@@ -1,0 +1,1001 @@
+transaction_id,order_date,customer_id,customer_name,country,product_id,product_category,quantity,price,payment_method,order_status
+T1,2026-01-03,C199,Calvin Morton,US,P1,Home,3,392.65,PayPal,Returned
+T2,2026-02-03,C230,Nancy Ayala,DE,P10,Clothing,4,381.18,UPI,Returned
+T3,2026-01-05,C12,Seth Vazquez,DE,P31,Sports,1,17.83,Credit Card,Returned
+T4,2026-05-02,C236,Jessica Hall,CA,P137,Sports,5,12.79,UPI,Completed
+T5,2026-08-06,C228,Ashley Smith,AU,P86,Clothing,3,499.32,UPI,Returned
+T6,2026-05-29,C272,Tyrone Howard,AU,P199,Clothing,5,45.83,PayPal,Cancelled
+T7,2026-10-03,C107,Antonio Barber,US,P133,Books,3,237.18,PayPal,Completed
+T8,2026-04-04,C142,Lauren Mcdonald,FR,P189,Clothing,5,66.26,UPI,Returned
+T9,2026-11-27,C86,Donna Kline,US,P97,Clothing,5,219.82,UPI,Returned
+T10,2026-04-01,C42,Matthew Beard,US,P11,Home,4,-67.28427747366733,PayPal,Completed
+T11,2026-06-15,C296,Christina Lindsey,UK,P150,Books,3,367.48,Credit Card,Returned
+T12,2026-10-20,C56,Michelle Johnson,AU,P125,Clothing,5,288.69,Debit Card,Completed
+T13,2026-09-01,C219,William Cooke,CA,P54,Electronics,2,229.34,Debit Card,Returned
+T14,2026-07-30,C170,Erin Barber,XYZ,P198,Sports,5,307.7,Debit Card,Returned
+T15,2025-12-19,C238,Phillip Gomez,DE,P161,Electronics,5,269.79,Credit Card,Cancelled
+T16,2026-08-29,C135,Desiree Weber,CA,P8,Clothing,4,219.02,Debit Card,Completed
+T17,2025-12-27,C166,Stephanie Rodriguez,CA,P18,Clothing,2,405.35,Debit Card,Cancelled
+T18,2026-07-26,C150,Gregory Clark,DE,P177,Home,4,83.11,PayPal,Returned
+T19,2026-03-09,C49,Angel Sanchez,CA,P58,Sports,-3,121.35,Debit Card,Returned
+T20,2026-04-01,C204,Melissa Todd,AU,P125,Electronics,5,416.53,Debit Card,Returned
+T21,2026-04-10,,Dr. Dennis Stevenson,UK,P67,Electronics,4,425.12,PayPal,Returned
+T22,2026-05-08,C182,Jonathan Vargas,IN,P21,Books,3,155.81,UPI,Completed
+T23,2026-05-31,C288,Juan Jones,DE,P20,Electronics,2,48.69,Debit Card,Cancelled
+T24,2026-07-06,C270,Melissa Allen,IN,P74,Home,1,268.78,PayPal,Completed
+T25,2026-11-13,C97,Gloria Lang,UK,P109,Home,2,200.31,PayPal,Returned
+T26,2026-01-04,C76,Heidi Hanson,AU,P142,Clothing,4,407.1,Debit Card,Returned
+T27,2026-09-19,C113,David Morris,US,P81,Clothing,4,114.04,Debit Card,Completed
+T28,2026-06-25,C81,Jody Jensen,FR,P142,Home,1,36.34,PayPal,Cancelled
+T29,2026-06-08,C177,Marcus Andrews,CA,P110,Home,4,139.8,PayPal,Returned
+T30,2026-02-20,C149,Barbara Pearson,IN,P58,Clothing,1,478.1,Credit Card,Completed
+T31,2025-12-13,C138,Linda Perez,UK,P39,Home,1,438.32,UPI,Cancelled
+T32,2026-06-12,C77,Elizabeth Smith,US,P183,Electronics,1,92.68,UPI,Cancelled
+T33,2026-06-30,C187,Dr. Michael Ryan DDS,FR,P109,Clothing,2,185.62,PayPal,Completed
+T34,2026-06-03,C3,Sean Guzman,DE,P90,Sports,1,52.84,Debit Card,Completed
+T35,2026-09-07,C131,Michelle Jones,DE,P50,Clothing,2,53.58,UPI,Returned
+T36,2026-02-04,C231,Jack Ferguson,IN,P186,Sports,5,460.01,PayPal,Completed
+T37,2026-05-22,C110,Tristan Perry,DE,P51,Clothing,4,452.83,Debit Card,Completed
+T38,2026-02-26,C81,Sandra Woods,UK,P102,Sports,5,210.95,UPI,Cancelled
+T39,2026-01-08,C96,Trevor Ross,US,P196,Electronics,5,192.28,Credit Card,Completed
+T40,2026-06-09,C101,Jennifer Ferguson,FR,P70,Clothing,5,405.99,Credit Card,Cancelled
+T41,2026-07-27,C10,Michael Franklin,IN,P144,Clothing,1,35.48,Credit Card,Cancelled
+T42,2026-05-25,C280,Nathan Robinson,IN,P132,Electronics,4,186.11,Credit Card,Returned
+T43,2026-09-30,C202,Cody Figueroa,AU,P73,Clothing,5,21.19,Credit Card,Returned
+T44,2026-06-03,C42,Colleen Hooper,IN,P36,Home,4,297.12,UPI,Completed
+T45,2026-02-07,C54,Angela Moreno,AU,P21,Sports,4,91.6,Debit Card,Cancelled
+T46,2026-10-28,C36,Jacob Petty,UK,P76,Electronics,4,474.87,Debit Card,Cancelled
+T47,2026-05-25,C253,Christopher Cardenas,US,P122,Clothing,5,167.44,Debit Card,Completed
+T48,2026-06-30,C116,Amy Webster,IN,P153,Electronics,4,260.51,UPI,Cancelled
+T49,2026-02-10,C216,Dr. Joshua Marquez,AU,P198,Books,1,241.96,Debit Card,Cancelled
+T50,2026-07-19,C201,William Jimenez,XYZ,P111,Books,1,337.84,Debit Card,Cancelled
+T51,2026-08-18,C3,Peter Guerrero,UK,P119,Home,2,116.43,Debit Card,Returned
+T52,2026-03-24,C131,Caroline Bell,FR,P107,Home,2,96.01,Debit Card,Returned
+T53,2026-06-18,C293,Crystal Rodriguez,IN,P188,Home,3,228.55,Debit Card,Completed
+T54,2026-10-21,C103,James Day,UK,P68,Clothing,5,114.6,Credit Card,Returned
+T55,2026-05-29,C59,Bradley Thompson,FR,P52,Electronics,3,342.61,PayPal,Completed
+T56,2026-05-07,C224,Tanner Rogers,DE,P40,Sports,3,10.28,UPI,Completed
+T57,2026-05-29,C273,Thomas Short,UK,P137,Clothing,5,418.87,Debit Card,Completed
+T58,2026-04-05,C107,Nichole Clark,CA,P68,Books,5,486.14,PayPal,Returned
+T59,2026-07-07,C166,Lori Scott,CA,P25,Electronics,5,291.81,PayPal,Completed
+T60,2026-06-03,C219,Claire Griffin,US,P81,Home,2,361.2,UPI,Cancelled
+T61,2025-12-17,C131,Morgan Gonzalez,DE,P91,Books,2,161.59,Credit Card,Completed
+T62,2026-04-05,C24,Laura Kim,CA,P182,Clothing,1,230.36,UPI,Cancelled
+T63,2026-05-09,C291,Russell Wilson,US,P163,Home,1,169.17,Debit Card,Returned
+T64,2026-10-05,C240,Lindsey Black,AU,P186,Clothing,4,353.28,PayPal,Completed
+T65,2026-03-01,C205,Jenna Jackson,US,P24,Clothing,2,224.74,PayPal,Completed
+T66,2026-11-11,C7,Victoria Mitchell,FR,P93,Electronics,4,62.34,PayPal,Returned
+T67,2026-09-14,C79,Patricia Waller,UK,P144,Home,4,330.24,PayPal,Completed
+T68,2025-12-31,C278,Jennifer Meyer,FR,P179,Sports,5,76.12,Debit Card,Returned
+T69,2026-04-09,C159,Terri Hampton,US,P156,Books,2,31.83,UPI,Cancelled
+T70,2026-02-05,C265,Cassandra Price,CA,P135,Clothing,3,99.65,UPI,Completed
+T71,2026-07-14,C25,Jodi Alexander,IN,P22,Clothing,4,400.29,Credit Card,Returned
+T72,2026-02-20,C15,Margaret Johnson,CA,P151,Clothing,4,462.27,Debit Card,Cancelled
+T73,2026-05-25,C81,Sharon Blair,CA,P98,Books,3,315.34,UPI,Returned
+T74,2026-01-17,C18,Travis Booth,DE,P92,Sports,5,247.56,Debit Card,Cancelled
+T75,2026-10-06,C213,Matthew Rodriguez,US,P36,Books,4,74.63,PayPal,Completed
+T76,2026-05-28,C188,Sarah Leon,CA,P39,Home,2,168.95,UPI,Cancelled
+T77,2026-02-08,C115,Robert Hughes,FR,P187,Electronics,1,-37.53615461926125,PayPal,Cancelled
+T78,2026-09-07,C4,Chelsea Nelson,IN,P40,Electronics,4,392.64,Credit Card,Completed
+T79,2026-04-06,C24,Robert Hill,FR,P47,Clothing,1,107.23,PayPal,Completed
+T80,2026-05-29,C98,Matthew Barton,FR,P131,Clothing,1,240.08,Debit Card,Cancelled
+T81,2026-03-30,C163,Joanna Morris,IN,P16,Clothing,3,480.8,PayPal,Completed
+T82,2026-11-24,C236,Erica Steele,UK,P24,Home,2,147.45,UPI,Returned
+T83,2026-02-03,C254,Heather Cox,CA,P35,Home,2,495.78,Credit Card,Cancelled
+T84,2026-09-24,C121,Mary Robinson,DE,P7,Home,4,239.28,UPI,Returned
+T85,2026-06-23,C238,Alyssa Davis,US,P188,Sports,4,448.66,UPI,Cancelled
+T86,2026-09-06,C212,Mrs. Patricia Porter,IN,P176,Home,2,254.03,PayPal,Returned
+T87,2026-01-18,C157,Lindsay Petersen,IN,P69,Electronics,4,183.75,PayPal,Completed
+T88,2026-07-03,C17,Henry Mcdonald DDS,DE,P184,Clothing,2,129.74,PayPal,Completed
+T89,2025-12-03,C257,Nicole James,US,P67,Electronics,2,424.93,Debit Card,Cancelled
+T90,2026-05-21,C41,Wendy Daniel,CA,P25,Home,4,194.06,PayPal,Completed
+T91,2026-09-02,C235,Joanne Livingston,CA,P86,Sports,1,404.06,Credit Card,Completed
+T92,2026-04-21,C211,Jennifer Martin,CA,P172,Home,2,452.1,UPI,Cancelled
+T93,2025-12-21,C35,Isaac Lane,CA,P16,Electronics,2,234.93,PayPal,Returned
+T94,2026-02-12,C127,Michelle Williams,CA,P14,Home,2,229.58,UPI,Returned
+T95,2026-06-19,C176,Lauren Martinez,AU,P114,Home,3,354.22,UPI,Cancelled
+T96,2026-07-16,C4,Michael Ward,AU,P198,Sports,3,345.8,Debit Card,Completed
+T97,2026-09-21,C50,Alexis Torres,DE,P90,Books,5,444.95,UPI,Completed
+T98,2026-01-01,C226,Sean Houston,CA,P97,Home,2,290.68,UPI,Cancelled
+T99,2026-08-27,C179,Edward Torres,DE,P34,Sports,4,292.28,UPI,Completed
+T100,2026-10-16,,Robert Parker,IN,P60,Books,3,172.56,Credit Card,Completed
+T101,2026-08-25,C173,Alejandro Barber,CA,P83,Sports,3,430.88,UPI,Returned
+T102,2026-06-25,C95,Cheyenne Lee,DE,P53,Electronics,5,348.62,UPI,Completed
+T103,2026-09-17,C191,Elizabeth Hernandez,UK,P50,Clothing,1,314.09,Credit Card,Cancelled
+T104,2026-08-04,C293,Jeremy Dean,FR,P25,Sports,5,412.2,PayPal,Returned
+T105,2026-09-15,C33,Joshua Lopez,AU,P178,Books,3,318.22,UPI,Cancelled
+T106,2025-12-20,C93,Todd Campbell,FR,P193,Electronics,3,444.72,PayPal,Returned
+T107,2026-04-18,C48,Alyssa Mathis,AU,P174,Sports,3,29.0,UPI,Returned
+T108,2025-12-15,C158,Megan Caldwell,US,P190,Sports,5,11.14,Debit Card,Cancelled
+T109,2026-11-27,C284,Kevin Reynolds,US,P53,Sports,2,232.34,Debit Card,Cancelled
+T110,2026-10-03,C104,Kimberly Miller,CA,P128,Electronics,3,48.57,UPI,Completed
+T111,2026-02-19,C10,Rachel Ferrell,DE,P197,Sports,5,166.42,UPI,Completed
+T112,2026-09-12,C265,Daniel Kennedy,IN,P140,Books,1,217.6,UPI,Completed
+T113,2025-11-28,C240,Monique Oliver,CA,P185,Clothing,1,138.46,PayPal,Completed
+T114,2026-05-13,C121,Shirley Rios,AU,P20,Electronics,3,488.59,PayPal,Returned
+T115,2025-12-24,C181,Lindsay Johnston,IN,P3,Clothing,4,88.58,UPI,Returned
+T116,2026-09-05,C14,Deborah Martin,FR,P160,Home,-3,375.09,UPI,Completed
+T117,2026-08-02,C57,Troy Kaufman,US,P168,Sports,3,87.25,Credit Card,Completed
+T118,2026-10-28,C44,Jacqueline Davis,DE,P172,Electronics,3,164.58,Debit Card,Completed
+T119,2026-09-10,C285,Heather Terry,AU,P101,Sports,3,357.12,Debit Card,Cancelled
+T120,2026-01-17,C267,Alicia Hoover,US,P178,Books,2,357.07,Credit Card,Returned
+T121,2026-06-28,C209,Melanie Day,AU,P4,Home,3,389.94,Debit Card,Returned
+T122,2026-04-18,C41,Ronald Long,DE,P72,Home,2,108.24,UPI,Returned
+T123,2025-12-25,C131,Nicholas Woods,AU,P156,Sports,2,23.39,PayPal,Completed
+T124,2026-01-06,C265,Ashley Thomas,AU,P90,Books,3,179.09,PayPal,Completed
+T125,2026-11-10,C128,Marissa Sanchez,FR,P133,Electronics,1,377.52,Debit Card,Cancelled
+T126,2026-05-09,C41,Matthew Moore,US,P6,Home,5,106.99,Debit Card,Completed
+T127,2026-09-07,C130,Sheryl Hicks,AU,P45,Clothing,1,368.14,PayPal,Returned
+T128,2026-09-30,C62,Paula Smith,IN,P119,Clothing,4,150.06,Credit Card,Cancelled
+T129,2026-07-11,C56,Michelle Davis,US,P178,Books,3,265.68,Debit Card,Completed
+T130,2026-05-12,C245,Keith Harrington,US,P4,Home,4,214.99,Credit Card,Returned
+T131,2026-10-05,C26,Rachel Williams,US,P19,Sports,2,23.85,PayPal,Cancelled
+T132,2026-08-16,C210,Maureen Barrera,US,P2,Electronics,3,245.06,PayPal,Returned
+T133,2026-08-05,C214,David Smith,IN,P62,Sports,5,342.08,Credit Card,Returned
+T134,2025-12-07,C158,Keith Aguirre,IN,P130,Electronics,5,16.98,PayPal,Returned
+T135,2026-11-06,C185,Jason Stevens,CA,P186,Home,1,373.44,Credit Card,Completed
+T136,2026-04-21,C210,James Valenzuela,FR,P146,Home,5,307.61,Debit Card,Cancelled
+T137,2026-03-11,C172,Jeremy Franklin,CA,P131,Books,2,440.19,UPI,Cancelled
+T138,2026-05-14,C15,Shelley Long,DE,P161,Electronics,3,456.9,UPI,Returned
+T139,2026-05-04,C260,Andrew Mcknight,UK,P6,Electronics,3,393.31,Debit Card,Returned
+T140,2026-05-08,C220,Michael Webster,FR,P76,Electronics,2,226.01,Credit Card,Cancelled
+T141,2026-05-17,C222,Amber Reynolds,CA,P40,Clothing,1,379.48,Credit Card,Returned
+T142,2026-11-08,C228,Christina Gonzales,US,P49,Books,2,323.65,Credit Card,Returned
+T143,2026-05-31,C273,Alisha Green,IN,P170,Electronics,3,-79.64748880324929,Credit Card,Returned
+T144,2026-01-01,C102,Gina Lewis,AU,P36,Sports,3,-80.05419289983993,Credit Card,Cancelled
+T145,2026-06-30,C16,Roy Torres,FR,P103,Home,3,176.92,Debit Card,Returned
+T146,2026-10-26,C173,Tracy Moore,CA,P192,Books,5,433.45,Debit Card,Completed
+T147,2026-07-01,C164,Brittany Calderon,AU,P159,Clothing,1,318.77,Debit Card,Cancelled
+T148,2026-02-23,C254,Sarah Ray,DE,P164,Electronics,2,158.33,Debit Card,Completed
+T149,2026-07-16,C62,Kristina Schultz,AU,P150,Books,5,402.96,UPI,Completed
+T150,2026-03-04,C234,Amanda Lopez,AU,P69,Books,1,214.56,UPI,Returned
+T151,2025-12-01,C287,Brian Chapman,UK,P170,Clothing,4,-80.35047403514636,Debit Card,Cancelled
+T152,2026-10-26,C193,Nicole Stephens,AU,P62,Clothing,4,380.09,Debit Card,Completed
+T153,2026-06-17,C106,Joshua Walker,UK,P190,Books,2,256.81,Debit Card,Cancelled
+T154,2026-03-02,C185,Wesley Massey,CA,P95,Clothing,1,372.25,PayPal,Returned
+T155,2026-01-07,C164,Sandra Berry,UK,P183,Clothing,4,472.23,UPI,Completed
+T156,2026-01-28,C230,Tiffany Mcconnell,DE,P140,Sports,2,480.6,UPI,Returned
+T157,2026-01-25,C72,Jay Robinson,CA,P126,Sports,3,50.79,Credit Card,Cancelled
+T158,2026-06-14,C267,Mary Smith,CA,P29,Electronics,2,135.55,UPI,Cancelled
+T1,2026-03-21,C186,Timothy Kelly,FR,P123,Home,1,248.46,Credit Card,Returned
+T160,2026-04-30,C172,Michelle Pierce,IN,P183,Electronics,2,322.08,Credit Card,Completed
+T161,2026-06-01,C160,Lauren Phillips,FR,P155,Home,1,463.42,PayPal,Cancelled
+T162,2025-12-23,C81,Jaime Berry,FR,P176,Clothing,5,479.04,Credit Card,Returned
+T163,2026-05-06,C266,John Campbell,UK,P103,Sports,4,373.81,UPI,Returned
+T164,2026-01-22,C38,Joyce Baird,US,P45,Home,5,310.83,Debit Card,Cancelled
+T165,2026-08-02,C44,Steven Hamilton,CA,P148,Books,4,306.37,Credit Card,Completed
+T166,2025-12-24,C208,Carol Wilson,FR,P57,Electronics,3,30.75,Credit Card,Returned
+T167,2026-06-23,C282,Penny Sanchez,FR,P119,Books,3,280.75,Debit Card,Returned
+T168,2026-05-10,C17,Donna Reynolds,AU,P52,Clothing,-3,321.01,Debit Card,Returned
+T169,2026-05-20,C71,Jeffrey Rodriguez,UK,P159,Sports,2,17.11,PayPal,Cancelled
+T170,2026-06-14,C144,Nathaniel Howard,FR,P109,Sports,3,493.87,Debit Card,Cancelled
+T171,2026-03-17,C145,Jennifer Garner,DE,P23,Books,3,326.09,Debit Card,Cancelled
+T172,2026-07-20,C108,Jeremy White,FR,P143,Sports,5,203.5,UPI,Cancelled
+T173,2026-09-15,C10,Brandi Castro,IN,P114,Electronics,1,473.97,Debit Card,Completed
+T174,2026-03-10,C150,Jessica Henderson,US,P112,Home,1,258.34,Credit Card,Completed
+T175,2026-05-10,C249,James Morales,UK,P171,Clothing,4,466.11,Debit Card,Returned
+T176,2026-10-29,C29,Sue Cannon,FR,P147,Books,4,293.28,Debit Card,Cancelled
+T177,2026-05-06,C178,Kimberly Brown,IN,P91,Electronics,1,178.51,UPI,Cancelled
+T178,2026-04-09,C277,Sonia Patton,IN,P111,Clothing,5,292.73,Debit Card,Returned
+T179,2026-07-23,C186,Mercedes Boyle,US,P190,Clothing,5,477.08,Credit Card,Completed
+T180,2026-08-08,C193,Dennis Conway,CA,P12,Books,4,356.37,Credit Card,Cancelled
+T181,2026-01-30,C179,Justin Jackson MD,US,P172,Electronics,1,45.33,Credit Card,Cancelled
+T182,2026-02-16,C29,Nicole Rice,FR,P20,Electronics,3,407.49,PayPal,Cancelled
+T183,2026-03-07,C144,Ashley Barron,UK,P133,Sports,5,414.95,Debit Card,Returned
+T184,2026-12-28 16:27:51.748859,C289,Summer Sanders,CA,P164,Electronics,3,140.65,Debit Card,Completed
+T185,2026-01-20,C8,Nancy Robertson,US,P133,Electronics,1,320.77,Credit Card,Cancelled
+T186,2026-10-26,C54,Laura Young,UK,P182,Home,5,496.98,Debit Card,Returned
+T187,2026-11-04,C180,Natasha Meyer,DE,P28,Home,5,298.9,Credit Card,Returned
+T188,2026-10-18,C166,Mr. Mark Owens,UK,P4,Clothing,4,98.88,Credit Card,Returned
+T189,2026-07-23,C67,Nicholas Rodriguez,IN,P20,Books,1,79.49,UPI,Completed
+T190,2026-01-30,C98,Sara Orr,IN,P142,Electronics,5,351.07,UPI,Completed
+T191,2026-09-07,C20,Carla Gibbs,FR,P68,Books,3,257.65,PayPal,Cancelled
+T192,2026-01-09,C268,Jonathan Stewart,DE,P145,Sports,3,345.22,Debit Card,Returned
+T193,2025-12-21,C240,Teresa Winters,US,P62,Electronics,5,79.28,UPI,Completed
+T194,2026-09-01,C231,Leslie Robinson,UK,P42,Electronics,1,338.93,Credit Card,Completed
+T195,2026-01-11,C6,Randall Wells,DE,P69,Books,4,382.48,UPI,Cancelled
+T196,2026-02-02,C173,Mr. Roy Alvarado,CA,P100,Home,-2,73.47,Debit Card,Returned
+T197,2026-02-17,C143,James Dawson,US,P97,Books,4,205.16,UPI,Cancelled
+T198,2026-01-13,C288,Elaine Nguyen,IN,P9,Books,5,452.25,UPI,Returned
+T199,2026-09-13,C83,Christina Williams,US,P155,Sports,2,365.54,PayPal,Completed
+T200,2026-11-15,C164,Jesse Merritt,US,P169,Home,3,190.95,UPI,Returned
+T201,2026-10-13,C286,Gloria Blake,DE,P137,Clothing,1,60.48,Credit Card,Completed
+T202,2026-09-17,C26,James Brown,FR,P192,Electronics,1,403.02,Credit Card,Completed
+T203,2026-08-18,C25,Douglas Swanson,AU,P162,Sports,2,119.73,UPI,Returned
+T204,2026-03-05,C283,Kim Adams,XYZ,P18,Sports,3,175.59,Debit Card,Returned
+T205,2026-08-07,C268,Manuel Miller,DE,P166,Clothing,3,56.06,PayPal,Cancelled
+T206,2025-12-03,C139,Jessica Wong,DE,P123,Electronics,4,267.4,Debit Card,Cancelled
+T207,2026-01-14,C243,Sandra Liu,FR,P169,Electronics,1,277.77,Credit Card,Returned
+T208,2026-02-27,C48,Olivia Vega,US,P153,Clothing,3,42.0,PayPal,Completed
+T209,2026-03-06,C33,Karen Zuniga,AU,P111,Electronics,2,439.28,Credit Card,Completed
+T210,2026-03-16,C263,Deborah Robinson,CA,P173,Electronics,3,362.54,UPI,Completed
+T211,2026-03-14,C6,Victoria Randolph,CA,P127,Clothing,4,372.96,PayPal,Cancelled
+T212,2026-10-15,C144,Dave Johnson,US,P179,Sports,3,248.07,Debit Card,Cancelled
+T213,2026-04-20,C165,Donald Reed,UK,P67,Home,5,424.66,Debit Card,Cancelled
+T214,2026-05-22,C115,Michael Holloway MD,UK,P126,Home,2,178.55,Debit Card,Completed
+T215,2026-07-29,C124,Isaac Watson,DE,P138,Books,3,285.13,PayPal,Returned
+T216,2026-05-24,C219,Justin Massey,FR,P195,Electronics,4,258.21,Credit Card,Cancelled
+T217,2025-12-25,C250,Stephanie Sanders,US,P67,Sports,1,21.47,PayPal,Returned
+T218,2026-04-12,C127,Tracy Jackson,UK,P26,Electronics,2,431.33,Credit Card,Cancelled
+T219,2026-02-13,C93,Henry Smith,CA,P128,Books,3,142.18,Credit Card,Cancelled
+T220,2026-04-06,C65,Sally Harmon,IN,P14,Books,3,189.06,Debit Card,Returned
+T221,2025-12-02,C68,Charles Lewis,UK,P157,Sports,1,137.1,PayPal,Completed
+T222,2025-12-24,C199,Adam Morris,AU,P141,Sports,5,290.72,Debit Card,Cancelled
+T223,2026-04-11,C24,Jamie Thomas DVM,CA,P76,Sports,5,261.5,Credit Card,Cancelled
+T224,2026-06-11,C43,Cynthia Lee,DE,P168,Clothing,4,65.12,Credit Card,Returned
+T225,2026-05-02,C204,Wesley Tucker,DE,P101,Home,2,394.09,UPI,Completed
+T226,2026-07-26,C271,Jeanette Conley,US,P139,Clothing,3,127.76,UPI,Cancelled
+T227,2026-02-10,C181,Amy Davis,IN,P75,Sports,1,479.31,PayPal,Completed
+T228,2026-08-09,C205,Brenda Thompson,FR,P89,Clothing,1,216.61,Credit Card,Returned
+T229,2026-02-23,C43,Cindy Hubbard,CA,P44,Sports,5,233.86,UPI,Completed
+T230,2025-12-04,C216,Donna Herrera,FR,P89,Clothing,5,455.64,Debit Card,Returned
+T231,2026-06-11,C208,Mark Bell,DE,P109,Clothing,5,220.39,Debit Card,Returned
+T232,2026-09-13,C166,Lisa Warren,CA,P61,Electronics,3,128.58,PayPal,Cancelled
+T233,2026-10-25,C178,James Martin,CA,P196,Books,4,432.88,UPI,Cancelled
+T234,2026-09-02,C291,Maxwell Hamilton,DE,P155,Electronics,3,465.03,Credit Card,Cancelled
+T235,2026-10-24,C30,Alicia Calhoun,US,P80,Sports,5,488.41,Debit Card,Returned
+T236,2026-04-25,C35,Stephanie Wells,FR,P86,Clothing,2,418.44,Credit Card,Cancelled
+T237,2026-01-20,C279,Rebecca Kelly,FR,P79,Electronics,3,172.88,Debit Card,Returned
+T238,2026-03-13,C169,Anne Fleming DVM,CA,P83,Home,4,72.34,Debit Card,Completed
+T239,2025-12-02,C81,Justin Adams,AU,P123,Sports,3,307.55,Credit Card,Completed
+T240,2026-05-27,C195,Dennis Bowman,UK,P119,Books,2,110.4,Credit Card,Cancelled
+T241,2026-06-10,C147,Jeffrey Hamilton,AU,P135,Sports,2,324.36,UPI,Cancelled
+T242,2025-12-20,C9,Jennifer Owens,CA,P82,Clothing,5,98.03,Credit Card,Completed
+T243,2026-10-26,C146,Michelle Cook,AU,P42,Electronics,2,337.38,UPI,Completed
+T244,2026-06-23,C174,Amy Lindsey,UK,P91,Clothing,1,196.66,UPI,Completed
+T1,2026-12-28 16:27:51.748813,C40,Gary Nixon,AU,P108,Clothing,2,135.08,UPI,Completed
+T246,2026-05-29,C289,Jessica Gregory,DE,P12,Electronics,5,263.89,Debit Card,Returned
+T247,2026-05-15,C287,Cindy Owens,DE,P86,Electronics,2,90.01,Debit Card,Returned
+T248,2026-03-06,C123,Kathleen Bradshaw,FR,P140,Books,3,203.86,Credit Card,Cancelled
+T249,2026-04-15,C273,Ashley Heath,CA,P42,Home,5,18.28,Credit Card,Cancelled
+T250,2026-03-11,C127,Michael Guerra,FR,P131,Electronics,1,44.22,Debit Card,Completed
+T251,2026-10-09,C15,Timothy Ingram,UK,P165,Books,2,291.56,PayPal,Cancelled
+T252,2026-09-05,C279,Jonathan Landry,FR,P35,Books,4,63.91,PayPal,Returned
+T253,2026-03-29,C207,Chloe Ryan,US,P15,Home,4,455.97,UPI,Returned
+T254,2026-02-22,C165,Keith Johnson,DE,P84,Sports,2,99.65,Debit Card,Cancelled
+T255,2026-01-02,C35,Ryan Rodriguez,CA,P148,Books,4,268.39,UPI,Returned
+T256,2026-11-20,C165,Edward Sheppard III,AU,P5,Clothing,3,114.29,UPI,Completed
+T257,2026-02-18,C96,Brian Sanchez,AU,P120,Sports,4,232.6,Credit Card,Returned
+T258,2026-01-14,C115,Jerry Miles,US,P66,Sports,2,321.22,Debit Card,Returned
+T259,2026-03-09,C200,James Rivera,UK,P136,Home,2,354.05,Credit Card,Cancelled
+T260,2025-12-17,C238,Bobby Garrett,UK,P66,Electronics,2,203.79,PayPal,Completed
+T261,2025-12-11,C146,Jennifer Smith,UK,P121,Electronics,1,409.01,Debit Card,Returned
+T262,2026-11-14,C151,Laura Turner,IN,P145,Clothing,4,324.53,Credit Card,Completed
+T263,2026-03-24,C112,Jacob Silva,CA,P191,Sports,5,170.91,UPI,Returned
+T264,2025-12-03,C244,Natasha Baker,CA,P175,Electronics,5,38.47,Debit Card,Cancelled
+T265,2026-03-13,C235,Peter Rogers,US,P181,Electronics,4,287.0,Credit Card,Returned
+T266,2026-02-17,C253,Brad Ruiz,FR,P103,Sports,5,102.56,Debit Card,Cancelled
+T267,2026-10-06,C128,Samantha Williams,UK,P142,Books,1,156.47,Credit Card,Completed
+T268,2026-04-02,C67,Thomas Barrera,UK,P45,Clothing,1,151.51,UPI,Returned
+T269,2026-09-23,C180,Andrew Miller,FR,P32,Home,3,-71.49450116038123,Credit Card,Completed
+T270,2026-05-19,C298,Katie Thompson,UK,P90,Clothing,5,149.93,Credit Card,Completed
+T271,2025-12-21,C129,David Alvarez,FR,P108,Books,1,115.9,UPI,Cancelled
+T272,2025-12-17,C87,Jason Hunt,AU,P178,Home,2,291.77,PayPal,Returned
+T273,2026-02-04,C20,Angela Cherry,US,P78,Home,3,319.8,UPI,Returned
+T274,2025-12-11,C109,Scott Brown,IN,P9,Home,3,186.43,Debit Card,Cancelled
+T275,2026-06-17,C48,Catherine Harris,AU,P189,Sports,3,121.32,UPI,Completed
+T276,2026-05-10,C288,Mary Williams,FR,P69,Books,5,387.49,PayPal,Completed
+T277,2026-02-12,C91,Mark Davis,UK,P135,Electronics,4,280.8,Debit Card,Returned
+T278,2026-03-12,C116,Terry Ortiz,US,P158,Books,1,39.69,Debit Card,Completed
+T279,2026-11-06,C242,Ellen Johnson,CA,P133,Electronics,2,299.35,Debit Card,Cancelled
+T280,2026-05-12,C211,Walter Thompson,FR,P68,Clothing,2,67.38,Credit Card,Cancelled
+T281,2026-09-01,C47,Mary Walker,DE,P82,Books,4,363.64,Debit Card,Returned
+T282,2026-06-24,,Michelle Reed,CA,P163,Home,2,191.43,PayPal,Cancelled
+T283,2026-07-04,C59,Karen Ellis,IN,P85,Sports,3,268.89,PayPal,Cancelled
+T284,2026-06-12,C185,Amber Holder,CA,P141,Sports,5,103.0,Credit Card,Cancelled
+T285,2025-11-27,C290,Jeffery Jones,US,P41,Books,1,290.86,PayPal,Returned
+T286,2026-09-01,C115,Joshua Gray,UK,P103,Electronics,3,226.98,Credit Card,Completed
+T287,2026-07-18,C247,Joseph Williams,US,P85,Electronics,5,10.11,Credit Card,Returned
+T288,2026-06-04,C238,Kimberly Lopez,AU,P96,Home,5,102.85,PayPal,Cancelled
+T289,2026-09-06,C72,Rachel Pollard,XYZ,P59,Electronics,2,180.25,PayPal,Returned
+T290,2026-01-27,C273,Rachel Stewart,UK,P31,Home,5,181.6,Debit Card,Returned
+T291,2026-03-20,C124,Jack Brennan,CA,P134,Clothing,4,220.19,PayPal,Returned
+T292,2025-12-18,C147,Aaron Douglas MD,IN,P113,Books,3,254.72,Debit Card,Completed
+T293,2026-05-17,C284,Mark Butler DDS,UK,P73,Books,1,361.79,PayPal,Cancelled
+T294,2026-12-28 16:27:51.748697,C243,Paul Larsen,UK,P90,Electronics,1,257.03,Debit Card,Completed
+T295,2026-07-20,C164,Deborah Jones,CA,P152,Electronics,2,312.1,PayPal,Completed
+T296,2026-09-21,C194,William Howard,UK,P40,Sports,4,264.31,PayPal,Cancelled
+T297,2026-04-23,C81,Karen Molina,US,P141,Sports,5,239.84,Debit Card,Completed
+T1,2026-08-16,C51,Sharon Duarte,DE,P16,Books,4,468.51,PayPal,Completed
+T299,2025-11-27,C237,Melissa Barnes,AU,P78,Home,1,70.11,PayPal,Completed
+T300,2026-07-21,C234,Mary Perez,US,P65,Home,4,474.36,UPI,Returned
+T301,2025-12-17,C30,Julie Brown,AU,P108,Sports,4,482.74,Debit Card,Returned
+T302,2025-12-16,C215,Rachel Thornton,IN,P100,Sports,1,303.92,Credit Card,Completed
+T303,2026-06-19,C159,Alan Sullivan,DE,P100,Clothing,4,377.48,UPI,Completed
+T304,2026-07-23,C116,Richard Brown,US,P81,Clothing,5,13.09,PayPal,Cancelled
+T305,2026-10-15,C159,Michelle Fletcher,IN,P28,Sports,4,15.02,UPI,Completed
+T306,2026-04-23,C300,Elizabeth Humphrey,IN,P17,Home,5,310.96,Debit Card,Returned
+T307,2026-07-10,C8,Dylan Jones,DE,P151,Clothing,2,193.36,Debit Card,Cancelled
+T308,2026-07-23,C165,Susan Henderson,IN,P57,Home,5,384.55,PayPal,Returned
+T309,2026-07-16,C29,Brenda Nguyen,CA,P136,Books,4,292.06,UPI,Cancelled
+T310,2026-10-19,C272,Charles Chapman,XYZ,P198,Books,4,351.64,Debit Card,Returned
+T311,2026-11-13,C145,William Hernandez,US,P136,Sports,3,483.8,Credit Card,Cancelled
+T312,2026-07-31,C95,Nicole White,UK,P112,Books,2,33.06,UPI,Returned
+T313,2026-01-17,C282,Julie Richards,AU,P122,Electronics,2,257.91,Credit Card,Returned
+T314,2026-04-23,C247,Rachel Peterson,IN,P183,Home,2,443.26,UPI,Returned
+T315,2026-02-19,C112,Danielle Rose,US,P62,Home,1,27.78,Debit Card,Cancelled
+T316,2026-06-19,C227,Hunter Kennedy,FR,P24,Home,4,48.28,Debit Card,Cancelled
+T317,2026-12-28 16:27:51.748797,C180,Charles Arias,US,P181,Electronics,2,58.6,Credit Card,Returned
+T318,2026-01-03,C68,Donald Carroll,US,P128,Clothing,2,339.54,UPI,Returned
+T319,2026-02-26,C170,Matthew Watson,IN,P149,Clothing,4,484.04,Debit Card,Completed
+T320,2026-03-19,C227,Margaret Shelton,AU,P135,Clothing,4,287.77,PayPal,Returned
+T321,2026-05-08,C67,Eric Nelson,US,P49,Books,1,432.71,Debit Card,Completed
+T322,2026-03-26,C153,Zachary Green,FR,P87,Electronics,1,-79.53190964844254,Credit Card,Completed
+T323,2026-01-30,C203,Erika Morgan,FR,P54,Sports,2,-44.38507054280535,Credit Card,Returned
+T324,2026-01-31,C253,Timothy Kane,US,P95,Home,3,456.66,UPI,Completed
+T325,2026-08-31,C220,Jason Jefferson,DE,P1,Clothing,2,257.61,Debit Card,Completed
+T326,2026-11-10,C105,Catherine Foster,US,P105,Books,2,377.21,PayPal,Cancelled
+T327,2026-11-05,,Mrs. Jessica Douglas,DE,P159,Sports,1,202.71,Credit Card,Completed
+T328,2026-06-11,C110,Amanda Richardson,FR,P43,Clothing,4,52.3,Debit Card,Completed
+T329,2026-12-28 16:27:51.748786,C279,Misty Snow,UK,P129,Electronics,2,67.03,UPI,Returned
+T330,2026-10-07,C290,Jamie Harrison,US,P29,Books,2,417.58,PayPal,Returned
+T331,2026-01-06,C169,Robert Wright,FR,P59,Clothing,1,354.28,Credit Card,Completed
+T332,2026-07-18,C158,Francis Williams,UK,P126,Sports,3,15.61,Debit Card,Cancelled
+T333,2026-03-29,C294,Melanie Gonzalez,DE,P105,Books,4,180.59,PayPal,Cancelled
+T334,2026-12-28 16:27:51.748575,C195,Debra Quinn,DE,P167,Books,5,195.47,UPI,Returned
+T335,2026-09-10,C114,Tyrone Cunningham,CA,P151,Books,5,14.06,Credit Card,Cancelled
+T336,2026-11-12,C224,Jeremy Miller,US,P103,Sports,2,48.61,Debit Card,Cancelled
+T337,2025-12-30,C279,Kenneth Farmer,IN,P105,Clothing,2,171.17,PayPal,Completed
+T338,2025-12-10,C208,Sandra Long,US,P189,Books,1,143.86,PayPal,Completed
+T339,2026-09-12,C237,Ariel Young,AU,P43,Clothing,5,44.54,Debit Card,Completed
+T340,2026-06-04,C72,Alexander Warren,IN,P69,Electronics,5,192.44,Credit Card,Returned
+T341,2026-03-10,C78,Steven Holden,US,P188,Home,5,53.63,Credit Card,Returned
+T342,2026-06-23,C288,Shelby Mercer,UK,P169,Books,2,494.04,Credit Card,Completed
+T343,2026-03-20,C219,Debra Fleming,CA,P76,Electronics,3,491.81,Debit Card,Returned
+T344,2026-11-23,C246,Haley Nelson,US,P38,Sports,4,423.68,UPI,Returned
+T345,2026-06-11,C171,Stephanie Martin,CA,P138,Sports,2,235.76,Debit Card,Completed
+T346,2026-10-28,C135,Tracy Kelly,UK,P167,Clothing,4,300.16,Credit Card,Returned
+T347,2026-11-21,C168,Douglas Chavez,AU,P160,Electronics,4,460.84,UPI,Returned
+T348,2026-11-24,C86,Lauren Harrison,AU,P34,Clothing,1,266.07,Credit Card,Cancelled
+T349,2025-12-28,C255,Michael Sheppard,UK,P152,Clothing,3,148.12,Credit Card,Cancelled
+T350,2026-07-16,C182,Brian Horton,FR,P187,Electronics,4,151.49,UPI,Completed
+T351,2026-08-12,C129,Erika Ali,FR,P46,Clothing,2,347.82,PayPal,Completed
+T352,2026-03-06,C281,James Smith,US,P141,Clothing,2,85.43,PayPal,Cancelled
+T353,2026-02-25,C50,Cathy Smith,US,P132,Clothing,5,120.2,Credit Card,Cancelled
+T354,2026-07-12,C229,Katelyn Kelly,UK,P194,Sports,4,479.94,UPI,Completed
+T355,2025-12-30,C21,Melanie Phelps,IN,P18,Home,3,438.1,UPI,Completed
+T356,2026-04-27,C229,Billy Wheeler,US,P96,Clothing,4,420.88,UPI,Cancelled
+T357,2026-03-17,C259,Nicole Griffin,DE,P15,Books,3,55.97,Debit Card,Returned
+T358,2026-04-19,C156,Bryan Williams,DE,P61,Electronics,3,213.92,Debit Card,Completed
+T359,2025-12-20,C32,Timothy Chaney,AU,P142,Sports,4,267.73,UPI,Completed
+T360,2026-10-02,C9,Nicole Pena,DE,P93,Home,1,176.51,Debit Card,Cancelled
+T361,2026-08-29,C130,Theodore Robinson,AU,P63,Clothing,5,397.37,UPI,Returned
+T362,2026-02-16,C295,Julia Fischer,IN,P6,Sports,5,286.08,UPI,Returned
+T363,2026-08-09,C46,Billy Anderson,AU,P21,Electronics,2,453.22,Debit Card,Returned
+T364,2026-02-14,C57,Christopher Spencer,US,P63,Home,4,445.34,UPI,Completed
+T365,2026-04-22,C35,Jessica Cole,CA,P172,Clothing,5,291.89,Debit Card,Cancelled
+T366,2025-11-27,C131,Hunter Hanna,UK,P82,Clothing,4,-50.113237526516805,PayPal,Completed
+T367,2026-08-27,C156,Kayla Guerrero,CA,P128,Clothing,5,-62.9736310067402,Credit Card,Completed
+T368,2026-03-08,C54,Lucas Smith,DE,P180,Home,3,308.48,UPI,Cancelled
+T369,2026-09-15,C274,Jenna Myers,US,P40,Sports,1,55.24,PayPal,Completed
+T370,2026-05-24,C262,Melissa Carter,AU,P107,Books,3,77.33,PayPal,Completed
+T371,2026-01-20,C150,Lisa Mendez,CA,P111,Home,3,492.57,PayPal,Cancelled
+T372,2025-12-17,C76,Teresa Wilkinson,FR,P56,Books,2,244.41,Credit Card,Completed
+T373,2026-03-11,C78,Stanley Bonilla,AU,P58,Clothing,4,247.94,PayPal,Cancelled
+T374,2026-08-12,C106,Robert Crawford,FR,P5,Home,1,448.47,PayPal,Cancelled
+T375,2026-05-17,C272,Jonathan Thompson,FR,P121,Sports,3,137.32,Debit Card,Cancelled
+T376,2026-05-03,C129,Kyle Gilmore,FR,P17,Home,1,249.12,UPI,Completed
+T1,2026-11-13,C104,Ernest Jackson,UK,P13,Electronics,4,286.92,Credit Card,Returned
+T378,2026-11-26,C285,James Walker,FR,P90,Books,5,48.87,PayPal,Returned
+T379,2026-06-24,C33,Kimberly Roberts,IN,P105,Books,2,314.53,UPI,Returned
+T380,2026-11-24,C25,Tiffany Mcbride,US,P150,Clothing,4,203.97,UPI,Returned
+T381,2026-02-16,C262,Christopher Hernandez,US,P20,Clothing,5,255.48,Credit Card,Returned
+T382,2026-01-16,C1,William Evans,UK,P62,Electronics,5,474.71,Credit Card,Returned
+T383,2026-01-16,C94,Sue Lee,UK,P109,Electronics,2,433.6,Credit Card,Returned
+T384,2026-03-13,C71,Beth Martin,CA,P125,Electronics,1,294.03,PayPal,Returned
+T385,2026-08-15,C33,Daniel Perez,AU,P157,Clothing,2,94.62,Credit Card,Cancelled
+T386,2025-12-25,C144,Vanessa Rice,UK,P195,Books,1,116.31,UPI,Completed
+T387,2026-01-31,C238,Kelly Sanders,FR,P60,Home,4,139.54,Debit Card,Completed
+T388,2026-01-17,C163,Miss Jasmin Morris,DE,P90,Home,1,281.22,Debit Card,Returned
+T389,2026-09-02,C293,Sergio Garcia DVM,AU,P16,Clothing,4,388.37,PayPal,Returned
+T390,2026-01-01,C108,Megan Davis,DE,P189,Sports,2,263.84,Debit Card,Cancelled
+T391,2026-04-27,C289,Bonnie Benson,DE,P173,Home,2,87.73,Debit Card,Returned
+T392,2026-02-20,C184,Crystal Villarreal,IN,P72,Books,1,300.07,Debit Card,Completed
+T393,2026-09-11,C195,Brian Hill,US,P169,Home,2,439.58,Debit Card,Completed
+T394,2026-08-22,C257,Mr. James Smith,FR,P104,Home,1,128.87,Credit Card,Cancelled
+T395,2026-10-14,C139,Kimberly Harmon,US,P107,Electronics,2,444.58,Credit Card,Returned
+T396,2026-07-10,C71,Deanna Blackburn,FR,P166,Clothing,2,481.37,UPI,Returned
+T397,2026-09-12,C57,Shirley Lee,AU,P105,Electronics,4,239.41,Debit Card,Cancelled
+T398,2026-06-25,C86,Valerie Stein,UK,P173,Sports,3,258.49,PayPal,Completed
+T399,2026-12-28 16:27:51.748854,C61,Richard Graves,FR,P154,Electronics,1,291.73,PayPal,Completed
+T400,2026-06-09,C284,Michael Knight,AU,P104,Clothing,1,147.72,PayPal,Completed
+T401,2026-06-15,C291,Nicole Preston,DE,P63,Books,3,11.66,Credit Card,Returned
+T402,2026-07-02,C266,Alan Garza,US,P134,Books,5,273.68,PayPal,Cancelled
+T403,2025-12-12,C46,Tammy Johnson,FR,P124,Clothing,3,374.63,Credit Card,Returned
+T404,2026-03-29,C191,Heather Morales,AU,P24,Clothing,5,260.84,Debit Card,Completed
+T405,2026-09-04,C58,Tammy Mullins,US,P188,Books,3,310.21,PayPal,Completed
+T406,2026-09-11,C130,Felicia Miller,IN,P161,Home,3,157.14,Credit Card,Completed
+T407,2026-08-17,C251,Sandra Harrison,DE,P105,Sports,2,82.53,Debit Card,Cancelled
+T408,2026-04-18,C170,Alexandra Armstrong,US,P118,Books,-4,320.85,PayPal,Completed
+T409,2025-12-08,C72,Michele Payne,UK,P76,Books,5,320.67,Debit Card,Completed
+T410,2026-03-06,C80,Patrick Gordon,UK,P80,Home,2,137.64,Credit Card,Returned
+T411,2026-01-24,C70,Laura Lopez,FR,P109,Sports,2,152.67,UPI,Cancelled
+T412,2026-06-18,C39,Alicia Caldwell,AU,P75,Sports,4,416.01,PayPal,Returned
+T413,2026-07-29,C14,Deborah Stevenson,IN,P187,Books,2,289.23,Credit Card,Cancelled
+T414,2026-05-14,C63,Andrea Mcgee,US,P104,Home,3,257.81,PayPal,Returned
+T415,2026-09-22,C250,Robert Holmes,CA,P5,Home,3,316.28,PayPal,Returned
+T416,2026-10-13,C169,Megan Richardson DDS,US,P187,Clothing,3,277.54,Debit Card,Returned
+T417,2026-03-21,C76,James Avila,AU,P29,Home,3,16.44,Credit Card,Returned
+T418,2026-11-24,C200,Kathryn Cohen,DE,P21,Books,3,388.83,PayPal,Returned
+T419,2026-01-27,C5,Rachel Knight,CA,P66,Sports,1,285.62,Credit Card,Cancelled
+T420,2026-08-09,C275,Nicholas Barnes,CA,P42,Sports,3,-41.26920069464783,Credit Card,Cancelled
+T421,2026-07-17,C258,Stacy Eaton,UK,P32,Electronics,4,142.6,Debit Card,Completed
+T422,2026-05-31,C272,Tasha Warren,FR,P159,Books,3,459.75,PayPal,Returned
+T423,2026-10-18,C31,David Thomas DDS,US,P10,Home,2,260.46,PayPal,Completed
+T424,2026-04-23,C64,Christopher Walsh,AU,P131,Home,4,392.76,UPI,Returned
+T425,2026-10-06,C39,Kimberly Green,US,P42,Sports,4,14.24,Debit Card,Completed
+T426,2026-11-24,C54,Michael Hart,CA,P101,Clothing,2,44.26,UPI,Cancelled
+T427,2026-07-29,C194,Janet Bowman,DE,P158,Books,3,224.1,Credit Card,Cancelled
+T428,2026-10-22,C172,Annette Brown,AU,P165,Books,2,287.88,Debit Card,Returned
+T429,2025-12-07,C68,Thomas Newman,IN,P196,Electronics,3,246.17,UPI,Completed
+T430,2026-08-06,C3,Kendra Brown,UK,P3,Electronics,4,33.13,PayPal,Cancelled
+T431,2026-09-26,C229,Jade Strong,US,P180,Books,4,70.49,PayPal,Cancelled
+T432,2026-09-05,C127,Emily Murphy,IN,P69,Electronics,4,131.84,Credit Card,Cancelled
+T433,2026-01-25,C98,Dakota Castro,US,P125,Books,1,443.1,Credit Card,Completed
+T434,2026-04-17,C277,Lauren Harris,CA,P60,Home,1,99.86,Debit Card,Returned
+T435,2026-05-11,C173,Kristin Mccann,DE,P191,Home,2,97.54,UPI,Returned
+T436,2026-07-10,C299,Stephen Fisher,IN,P199,Clothing,4,39.38,Credit Card,Cancelled
+T437,2026-03-30,C134,Darrell Buckley,CA,P75,Books,5,343.09,Credit Card,Completed
+T438,2026-11-02,C174,Jasmine Adams,UK,P115,Electronics,2,490.57,PayPal,Cancelled
+T439,2026-02-22,C203,Lacey Garner,US,P83,Home,1,156.07,UPI,Completed
+T440,2026-07-21,C267,Amber Avery,IN,P4,Clothing,1,145.32,Debit Card,Completed
+T441,2026-10-04,C122,Kelly Carlson,US,P143,Books,5,421.47,Credit Card,Returned
+T442,2026-08-25,C142,Michael Jones,US,P52,Books,4,148.97,PayPal,Completed
+T443,2026-07-16,C136,Jennifer Walker,UK,P160,Electronics,4,365.38,PayPal,Returned
+T444,2026-11-17,C45,Laura Krause,CA,P117,Books,3,183.28,Debit Card,Cancelled
+T445,2026-06-09,C214,Brenda Lopez,US,P198,Sports,2,491.37,UPI,Returned
+T446,2026-07-24,C184,Courtney Davis,AU,P44,Books,3,105.81,UPI,Completed
+T447,2026-09-28,C95,Jordan Cabrera,DE,P199,Electronics,4,314.27,UPI,Cancelled
+T448,2026-01-06,C108,Paul Marsh,FR,P38,Books,5,84.51,Credit Card,Cancelled
+T449,2026-10-04,C56,Edward Salazar,UK,P133,Electronics,5,405.8,Credit Card,Returned
+T450,2026-04-21,C177,Nancy Butler,CA,P185,Books,5,155.56,Debit Card,Cancelled
+T451,2026-05-23,C47,Shaun Chaney,AU,P118,Clothing,4,24.9,UPI,Returned
+T452,2026-10-23,C2,Andrea Long,US,P25,Books,2,293.74,Debit Card,Cancelled
+T453,2026-10-03,C6,Julia Moreno,DE,P44,Home,3,294.88,UPI,Returned
+T454,2026-02-10,C264,Gerald Smith,AU,P128,Books,5,205.71,UPI,Returned
+T455,2026-07-23,C285,Roy Campbell,FR,P120,Books,2,465.03,UPI,Completed
+T456,2025-11-28,C217,Karen Gonzales,FR,P14,Books,1,134.08,Credit Card,Completed
+T457,2026-03-14,C268,Randy Rodriguez,US,P103,Electronics,4,319.13,Credit Card,Cancelled
+T458,2026-01-16,C248,Dr. Ryan Morrison,AU,P16,Clothing,4,178.27,Credit Card,Cancelled
+T459,2026-05-12,C144,Mark Jones,US,P119,Electronics,5,301.02,PayPal,Completed
+T460,2025-12-15,C254,Karina Nash,FR,P34,Books,2,211.22,Credit Card,Completed
+T461,2026-05-24,C231,Albert Reid,FR,P33,Home,5,445.79,UPI,Returned
+T462,2025-12-18,C13,Lisa Snyder,UK,P54,Books,3,498.23,Debit Card,Returned
+T463,2026-05-18,C188,Kristina Grimes,CA,P198,Sports,4,295.79,PayPal,Cancelled
+T464,2025-12-10,C233,Ashley Hess,IN,P126,Sports,5,283.12,PayPal,Cancelled
+T465,2026-05-17,C202,Mackenzie Martinez,IN,P121,Electronics,4,311.86,UPI,Completed
+T466,2026-11-12,C55,Erica Martinez,CA,P123,Electronics,4,330.39,Debit Card,Completed
+T467,2026-09-12,C60,Jennifer Campos,US,P107,Clothing,5,486.59,Credit Card,Completed
+T468,2026-09-29,C255,Heather Hernandez,UK,P95,Electronics,5,172.89,PayPal,Returned
+T469,2026-04-01,C276,Joseph Fisher,UK,P163,Electronics,5,44.18,UPI,Completed
+T470,2026-08-27,C161,David Herrera,FR,P113,Clothing,5,450.38,UPI,Completed
+T471,2026-09-12,C109,Wesley Phillips,IN,P105,Clothing,5,263.14,Credit Card,Returned
+T472,2026-10-17,C64,Luis Brown,AU,P81,Electronics,4,139.53,Debit Card,Returned
+T473,2026-04-16,C183,Sharon Hurst,AU,P177,Sports,4,10.27,UPI,Returned
+T474,2026-11-23,C29,Dennis Moore,IN,P128,Clothing,5,426.95,Credit Card,Completed
+T475,2026-10-07,C170,Sara Jones,US,P171,Books,3,403.06,Debit Card,Completed
+T476,2026-05-06,C55,Paul Schneider,FR,P91,Clothing,1,38.0,Debit Card,Returned
+T477,2025-12-30,C268,Jacqueline Cameron MD,UK,P12,Home,2,465.43,Credit Card,Cancelled
+T478,2026-05-05,C34,Caitlyn Henderson,IN,P56,Clothing,1,39.78,UPI,Cancelled
+T479,2026-05-26,C184,Yvonne Carr,FR,P111,Sports,1,145.92,Credit Card,Completed
+T480,2026-09-24,C138,Barbara Kane,UK,P190,Books,4,255.59,UPI,Completed
+T481,2026-03-08,C254,Deborah Miller,FR,P47,Clothing,4,365.66,PayPal,Completed
+T482,2026-03-31,C97,Philip Nelson,US,P142,Clothing,5,338.38,PayPal,Completed
+T483,2026-08-12,C25,Jamie Griffin,UK,P169,Clothing,2,310.32,Credit Card,Returned
+T484,2026-09-05,C83,Evelyn Colon,FR,P9,Electronics,3,476.65,UPI,Completed
+T485,2026-03-13,C296,Keith Hernandez,CA,P12,Sports,1,121.61,Credit Card,Completed
+T486,2026-11-20,C166,Timothy Cross,US,P184,Sports,4,155.21,Credit Card,Completed
+T487,2026-06-09,C66,Donna Butler,UK,P52,Clothing,3,486.81,UPI,Cancelled
+T488,2026-10-03,C119,Randall Adams,FR,P55,Books,2,134.28,Debit Card,Returned
+T489,2026-02-22,C295,Ryan Rhodes,IN,P173,Sports,1,229.96,UPI,Completed
+T490,2026-01-02,C27,Jared Anderson,CA,P12,Books,4,68.58,PayPal,Completed
+T491,2025-12-01,C157,Christopher Turner,FR,P97,Clothing,5,117.74,UPI,Completed
+T492,2026-03-04,C108,Sherri Thompson,IN,P85,Clothing,4,176.43,PayPal,Completed
+T493,2026-06-25,C235,Maria Stewart,FR,P116,Sports,5,384.68,Credit Card,Returned
+T1,2025-12-17,C276,David Walker,UK,P140,Books,2,285.74,UPI,Returned
+T495,2026-01-03,C5,Timothy Bennett,CA,P179,Sports,2,426.4,Debit Card,Cancelled
+T496,2026-04-11,C252,Samuel Baker,DE,P50,Books,2,49.25,Credit Card,Cancelled
+T497,2025-12-10,C298,Dana Avila,IN,P116,Home,2,24.69,PayPal,Returned
+T498,2026-07-07,C98,Christopher Barber,DE,P133,Clothing,1,479.85,UPI,Returned
+T499,2026-09-17,C132,Virginia Johnston,AU,P88,Clothing,3,344.68,UPI,Returned
+T500,2025-12-01,C77,Jo Edwards,US,P24,Sports,2,381.18,UPI,Completed
+T501,2026-06-04,C153,David Davies,UK,P84,Sports,4,316.53,UPI,Returned
+T502,2026-09-28,C3,Stephanie Avery,UK,P170,Home,1,476.92,UPI,Cancelled
+T503,2025-12-26,C152,Diane Rodriguez,IN,P82,Home,5,422.48,PayPal,Completed
+T504,2026-10-11,C139,Peggy Foster,AU,P188,Clothing,4,78.12,UPI,Cancelled
+T505,2026-09-08,C50,Sara Miller,CA,P173,Clothing,5,332.89,Credit Card,Cancelled
+T506,2025-12-12,C218,Shawn Rangel,CA,P147,Home,5,216.07,Debit Card,Cancelled
+T507,2025-12-29,C229,Angela Hunter,AU,P29,Books,4,94.93,Debit Card,Cancelled
+T508,2026-05-30,C202,Kevin Parks,IN,P108,Home,1,254.57,Debit Card,Cancelled
+T509,2026-02-25,C159,Shawn Simpson,CA,P21,Clothing,2,120.35,PayPal,Cancelled
+T510,2026-10-22,C152,Edward Smith,CA,P117,Clothing,1,495.15,UPI,Returned
+T511,2026-02-02,C51,Linda Martin,FR,P116,Clothing,4,462.55,Debit Card,Cancelled
+T512,2026-07-09,C134,William Zavala,US,P199,Clothing,2,14.34,UPI,Completed
+T513,2026-09-05,C107,David Rasmussen,CA,P135,Clothing,5,437.87,PayPal,Cancelled
+T514,2025-12-07,C181,Wendy Levine,AU,P44,Books,3,476.39,Debit Card,Cancelled
+T515,2025-12-15,C92,Kayla Morgan,US,P23,Electronics,2,437.12,UPI,Cancelled
+T516,2026-05-13,C42,Benjamin Cooper,IN,P106,Clothing,4,323.8,Credit Card,Completed
+T517,2025-12-24,C152,Garrett Owens,AU,P91,Home,2,330.68,Credit Card,Returned
+T518,2026-05-04,,Megan Lee,US,P194,Books,3,53.06,Debit Card,Completed
+T519,2026-05-10,C297,Thomas Alvarado,UK,P183,Home,1,412.63,UPI,Returned
+T520,2026-05-16,C242,Paige Evans,IN,P186,Clothing,1,298.97,UPI,Returned
+T521,2026-02-14,C144,Mark Newton,DE,P36,Electronics,1,30.49,Credit Card,Cancelled
+T522,2026-03-14,C30,Erik Lewis,DE,P179,Clothing,2,244.89,Debit Card,Cancelled
+T523,2026-08-30,C168,Natasha Nguyen,FR,P97,Electronics,3,410.89,Debit Card,Completed
+T524,2025-12-30,C102,Thomas Brown,AU,P15,Books,1,283.82,UPI,Cancelled
+T525,2026-02-26,C223,Natasha Reynolds,AU,P126,Home,3,368.58,UPI,Completed
+T526,2025-12-13,C195,Mrs. Lisa Shepard,DE,P57,Home,3,278.27,UPI,Cancelled
+T527,2026-02-21,C183,Cynthia Robles,CA,P89,Home,3,380.41,PayPal,Returned
+T528,2026-09-06,C280,Mark Dunn,AU,P186,Home,3,496.84,Debit Card,Cancelled
+T529,2026-11-13,C192,Joshua Meza,AU,P67,Sports,3,421.68,UPI,Cancelled
+T530,2026-04-25,C292,Kevin Allen,UK,P143,Sports,5,37.19,Debit Card,Completed
+T531,2026-06-24,C294,Javier Dunn MD,UK,P22,Clothing,4,387.66,Debit Card,Returned
+T532,2026-05-13,C238,Jason Decker,CA,P145,Sports,1,325.51,PayPal,Completed
+T533,2026-07-07,C157,Roberto Harris,DE,P84,Clothing,4,473.24,UPI,Cancelled
+T534,2025-12-29,C285,David Avila,DE,P90,Home,5,178.02,Credit Card,Completed
+T535,2026-05-19,C56,Leslie Wheeler,FR,P88,Home,4,319.42,UPI,Returned
+T536,2026-11-24,C267,Tina Thompson,UK,P59,Books,4,391.07,UPI,Returned
+T537,2026-04-12,C71,James Davis,CA,P62,Books,3,473.89,Debit Card,Completed
+T538,2026-07-21,C83,Nicole Robbins,IN,P122,Sports,4,266.05,Debit Card,Returned
+T539,2026-03-30,C182,Victor Daniels,DE,P16,Home,3,399.14,Debit Card,Cancelled
+T540,2026-07-29,C246,Heather Hill,CA,P177,Electronics,3,327.08,UPI,Cancelled
+T541,2026-03-20,C30,David Rose MD,CA,P151,Books,1,397.86,Credit Card,Returned
+T542,2026-04-06,C286,Jose Tucker,CA,P192,Electronics,2,465.2,Debit Card,Cancelled
+T543,2026-06-14,C48,Amy Sandoval,FR,P130,Sports,4,-15.024966241646068,PayPal,Cancelled
+T544,2026-06-08,C154,Wendy Figueroa,UK,P198,Home,1,377.82,UPI,Cancelled
+T545,2026-11-09,C262,Dale Morris Jr.,UK,P16,Home,5,401.92,Credit Card,Completed
+T546,2026-07-23,C129,Taylor Ramsey,DE,P32,Home,2,86.39,PayPal,Cancelled
+T1,2026-02-16,C297,Daniel Martin,FR,P53,Clothing,5,177.87,Credit Card,Cancelled
+T548,2026-04-04,C111,Kelly Mcdonald,DE,P81,Sports,1,207.7,PayPal,Completed
+T549,2026-04-05,C137,Brian Chavez,FR,P30,Electronics,2,444.98,Credit Card,Completed
+T550,2026-06-07,C77,Paul Neal,UK,P8,Home,1,299.49,PayPal,Cancelled
+T551,2026-06-30,C47,Dale Hess,DE,P177,Clothing,5,314.71,UPI,Completed
+T552,2025-12-07,C90,Michael Phillips,AU,P31,Books,4,186.77,PayPal,Cancelled
+T553,2026-03-15,C125,Christine Hanna,AU,P162,Electronics,1,126.9,PayPal,Returned
+T554,2026-07-18,C46,Cynthia Cummings,FR,P185,Books,1,433.7,PayPal,Completed
+T555,2026-02-05,C40,Timothy Wilkerson,US,P165,Clothing,5,198.52,Debit Card,Cancelled
+T556,2026-06-27,C137,Laura Hoover,UK,P190,Home,3,401.22,PayPal,Completed
+T557,2026-07-24,C86,Aaron Miller,UK,P161,Clothing,1,106.46,PayPal,Cancelled
+T558,2026-07-11,C99,Jason Gomez,AU,P19,Home,1,330.38,Debit Card,Cancelled
+T559,2026-08-20,C16,Albert Duncan,XYZ,P185,Clothing,3,193.47,Debit Card,Cancelled
+T560,2026-03-08,C47,Dylan Bowman,US,P40,Sports,4,258.5,Credit Card,Completed
+T561,2026-04-20,C54,Melissa Hinton,CA,P82,Clothing,5,228.72,UPI,Completed
+T562,2026-07-30,C288,Kaylee Ruiz,CA,P36,Sports,2,424.42,PayPal,Returned
+T563,2026-06-19,C168,John Johnson,US,P62,Home,3,316.31,UPI,Completed
+T564,2026-10-18,C201,Brooke Thomas,DE,P131,Electronics,1,446.77,Credit Card,Completed
+T565,2026-09-15,C194,Shannon Greer,IN,P146,Books,5,177.16,Debit Card,Cancelled
+T566,2026-05-14,C109,Jermaine Malone,UK,P181,Books,1,459.52,Debit Card,Returned
+T567,2026-10-03,C171,Ann Schaefer,FR,P81,Sports,5,332.25,Credit Card,Cancelled
+T568,2026-08-25,C244,Ashley Farley,US,P50,Home,4,241.12,UPI,Completed
+T569,2026-03-27,C24,Darrell Murphy,UK,P161,Electronics,2,18.05,Credit Card,Completed
+T570,2026-07-10,C255,Barbara Mueller,UK,P153,Electronics,4,126.67,PayPal,Cancelled
+T571,2026-03-18,C254,Emily Grant,CA,P56,Clothing,3,85.97,UPI,Completed
+T572,2026-09-18,C26,Michele Diaz,FR,P142,Home,1,251.61,PayPal,Returned
+T573,2026-02-16,C214,Shelly Clark,AU,P47,Books,5,61.23,Credit Card,Returned
+T574,2026-03-26,C170,Amber Donovan MD,AU,P54,Sports,1,482.06,PayPal,Cancelled
+T575,2026-02-28,C50,Wayne Ortiz,IN,P159,Clothing,5,225.72,UPI,Completed
+T576,2026-05-27,C186,Alyssa Clay,IN,P57,Electronics,4,217.78,Credit Card,Returned
+T577,2026-12-28 16:27:51.748614,C137,Mark Martin,IN,P180,Sports,5,34.93,UPI,Cancelled
+T578,2026-11-15,C92,Krystal Diaz,CA,P83,Clothing,3,114.74,PayPal,Cancelled
+T579,2026-10-18,C154,Kathryn Mccall,AU,P149,Electronics,4,342.54,Debit Card,Completed
+T580,2026-06-19,C179,Nicholas Howell,FR,P171,Electronics,3,238.08,UPI,Returned
+T581,2025-12-29,C132,Rachel Perez,DE,P53,Home,2,261.68,PayPal,Returned
+T582,2026-03-20,C239,Troy Cook,CA,P73,Clothing,5,44.37,Debit Card,Returned
+T583,2026-01-01,C159,Sarah Guerra,CA,P49,Electronics,4,496.28,Debit Card,Cancelled
+T584,2025-12-09,C161,Ashley Fitzpatrick,UK,P88,Books,5,167.39,Credit Card,Returned
+T585,2026-03-22,C136,Alan Odonnell,IN,P185,Home,2,88.0,PayPal,Returned
+T586,2026-06-30,C263,Jennifer Hill,AU,P56,Home,1,435.11,Debit Card,Cancelled
+T587,2026-10-12,C161,Robin Bailey,DE,P18,Electronics,4,404.9,PayPal,Returned
+T1,2026-03-06,C77,Natalie Olson,AU,P53,Electronics,1,43.57,Credit Card,Completed
+T589,2026-10-11,C291,Heather Hernandez,AU,P7,Home,1,209.79,UPI,Completed
+T590,2026-07-25,C245,Kelly Reed,FR,P72,Electronics,3,430.43,Debit Card,Cancelled
+T591,2026-04-19,C121,Johnny Bean,IN,P9,Home,5,332.85,UPI,Completed
+T592,2026-02-28,C8,Brooke Harper,US,P6,Clothing,2,244.62,Credit Card,Cancelled
+T593,2025-12-31,C244,Chad Watson,DE,P195,Clothing,3,305.76,PayPal,Returned
+T594,2026-03-23,C74,Matthew Hodge,IN,P121,Electronics,4,308.17,PayPal,Cancelled
+T595,2026-10-22,C141,Joshua Ponce,FR,P169,Books,4,288.57,PayPal,Cancelled
+T596,2026-02-10,C69,Edgar Johnson,AU,P150,Electronics,3,212.15,Credit Card,Returned
+T597,2026-10-16,C139,Kathleen Rodriguez,CA,P6,Electronics,4,441.1,Debit Card,Returned
+T598,2026-05-16,C252,Kelly Robinson,AU,P47,Home,5,133.55,UPI,Completed
+T599,2026-02-13,C164,Tammy Gonzalez,UK,P114,Home,1,103.89,Debit Card,Cancelled
+T1,2026-07-25,C66,Kathleen Robinson,AU,P114,Electronics,3,36.56,Debit Card,Returned
+T601,2026-07-31,C245,Christina Larson,DE,P191,Clothing,1,74.08,Debit Card,Completed
+T602,2026-09-26,C42,Mark Williams,CA,P69,Home,2,78.93,UPI,Returned
+T603,2026-10-22,C250,Jonathan Blair,FR,P128,Electronics,4,127.52,UPI,Returned
+T604,2026-12-28 16:27:51.748781,C221,Pamela Hurst,US,P41,Sports,2,90.3,PayPal,Returned
+T605,2026-10-07,C141,Jennifer Hernandez,CA,P163,Books,1,403.4,UPI,Completed
+T606,2026-11-08,C243,Nathan Ayers,US,P177,Clothing,5,220.58,Credit Card,Completed
+T607,2026-04-09,C269,Jennifer Bates,AU,P147,Sports,2,473.38,PayPal,Cancelled
+T608,2026-09-08,C252,Keith Weeks,CA,P144,Electronics,4,59.05,Credit Card,Cancelled
+T609,2026-03-15,C15,Dana Williams,IN,P110,Electronics,5,484.52,UPI,Returned
+T610,2026-03-29,C244,Lauren Hardy,UK,P30,Home,1,465.23,Credit Card,Cancelled
+T611,2026-09-29,C298,Brian Gray,AU,P161,Sports,2,126.29,UPI,Cancelled
+T612,2026-03-17,C181,Michele Nguyen,DE,P29,Sports,2,36.54,Credit Card,Cancelled
+T613,2026-01-07,C38,Andrea Burnett,CA,P28,Books,3,272.54,PayPal,Cancelled
+T614,2026-10-23,C110,Duane Harris,UK,P176,Electronics,5,386.29,PayPal,Cancelled
+T615,2025-12-03,C285,Emily Lara,UK,P118,Electronics,3,282.67,PayPal,Completed
+T616,2026-09-05,C114,Stephen Morgan,US,P55,Clothing,3,406.98,UPI,Returned
+T617,2026-09-22,C261,Brent Gibson,DE,P120,Sports,4,248.23,Debit Card,Completed
+T618,2026-07-21,C65,Veronica Randall,AU,P47,Sports,5,63.06,Credit Card,Returned
+T619,2025-12-21,C55,Brianna Dillon,FR,P77,Sports,4,160.1,Debit Card,Cancelled
+T620,2026-01-03,C150,Dr. Elizabeth Nguyen PhD,US,P6,Clothing,4,80.99,Debit Card,Returned
+T621,2026-09-07,C7,Christopher Evans,FR,P31,Books,4,143.17,UPI,Cancelled
+T622,2026-02-01,C216,Rodney Burns,FR,P103,Books,3,78.5,Credit Card,Cancelled
+T623,2026-01-31,C73,John Scott,CA,P130,Electronics,4,414.26,Credit Card,Cancelled
+T624,2026-12-28 16:27:51.748595,C81,Anna Smith,US,P12,Clothing,3,247.63,PayPal,Completed
+T625,2025-12-04,C207,Robert Diaz,UK,P179,Sports,3,431.55,PayPal,Cancelled
+T626,2026-11-22,C254,Daniel Davis,DE,P21,Home,1,475.96,Credit Card,Returned
+T627,2026-10-04,C131,Jeffrey Reed,US,P178,Clothing,2,64.35,Debit Card,Returned
+T628,2026-03-21,C116,Joshua Casey,DE,P40,Books,4,230.69,UPI,Completed
+T629,2026-07-26,C159,Chad Long,CA,P42,Books,1,303.69,PayPal,Returned
+T630,2026-06-23,C288,Christina Lewis,UK,P23,Books,1,421.79,Debit Card,Returned
+T631,2026-08-14,C58,Jose Adams,CA,P80,Clothing,3,118.7,UPI,Cancelled
+T632,2026-10-04,C293,Allen Wood,FR,P38,Clothing,4,395.64,Credit Card,Returned
+T633,2026-05-06,C232,Stephen Gomez,DE,P11,Electronics,5,462.34,Debit Card,Cancelled
+T634,2026-02-10,C186,Brian Jordan,IN,P27,Home,3,240.94,Credit Card,Returned
+T635,2026-05-25,C169,Scott Hardin,US,P40,Sports,4,166.6,Credit Card,Cancelled
+T636,2025-12-19,C226,Sue May,AU,P48,Clothing,1,111.44,Debit Card,Cancelled
+T637,2026-05-08,C202,Judith Torres,CA,P105,Sports,5,280.56,Debit Card,Completed
+T638,2026-05-22,C199,Brian Velazquez,IN,P46,Books,2,417.35,Debit Card,Cancelled
+T639,2026-11-15,C279,Leonard Watson,UK,P179,Clothing,2,319.35,Credit Card,Completed
+T640,2026-10-13,C212,Deborah Griffin,IN,P92,Home,1,417.3,PayPal,Cancelled
+T641,2025-12-01,C130,Daniel Cooley,AU,P15,Home,3,326.39,Debit Card,Cancelled
+T642,2026-07-17,C187,Randy Barr,IN,P87,Sports,2,473.76,UPI,Completed
+T643,2026-08-26,C102,John Williams,AU,P47,Books,2,434.09,Credit Card,Returned
+T644,2026-09-13,C154,Brianna Chavez,US,P184,Books,3,121.57,UPI,Completed
+T645,2026-11-10,C267,Mr. Charles Rodriguez,IN,P158,Electronics,3,321.56,PayPal,Returned
+T646,2026-05-27,C156,Jill Stokes,XYZ,P45,Electronics,1,495.77,PayPal,Cancelled
+T1,2026-09-26,C95,Logan Mitchell,US,P93,Home,1,188.72,Credit Card,Completed
+T648,2026-11-10,C254,Shaun Lucas,CA,P33,Home,1,203.88,UPI,Cancelled
+T649,2026-04-27,C33,Mark Duncan,FR,P46,Home,5,87.26,Credit Card,Completed
+T650,2026-11-18,C127,Penny Collins,US,P95,Clothing,2,401.8,PayPal,Completed
+T651,2026-06-14,,Donald Kline,CA,P117,Clothing,1,326.78,Debit Card,Returned
+T652,2025-12-15,C52,Matthew Reeves,UK,P158,Books,5,51.64,PayPal,Cancelled
+T653,2026-10-06,C4,Andrea Perkins,US,P165,Books,2,384.81,Debit Card,Completed
+T654,2026-06-07,C245,Justin James,IN,P33,Sports,2,98.17,Credit Card,Cancelled
+T655,2026-04-07,C149,David George,IN,P14,Electronics,3,234.45,Debit Card,Completed
+T656,2026-06-11,C228,Cynthia Olsen,US,P163,Books,3,263.25,Credit Card,Returned
+T657,2026-10-12,C187,Anthony Scott,DE,P114,Clothing,3,233.17,Credit Card,Completed
+T658,2026-01-22,C96,Andrew Gonzales,CA,P11,Sports,2,220.66,Credit Card,Returned
+T659,2026-11-13,C147,Cody Aguilar,IN,P139,Sports,3,260.77,Debit Card,Completed
+T660,2026-05-23,C64,Joseph Scott,FR,P4,Books,5,127.06,Debit Card,Cancelled
+T661,2025-12-01,C128,Shane Davis,US,P60,Clothing,5,246.81,UPI,Returned
+T662,2026-07-29,C227,Victoria Koch,FR,P103,Home,2,120.97,UPI,Returned
+T663,2026-07-17,C288,Andrew Hall,IN,P129,Sports,2,106.61,Debit Card,Cancelled
+T664,2026-09-30,C189,Karen Andrade,IN,P78,Clothing,2,238.92,Credit Card,Cancelled
+T665,2026-04-29,C195,Justin Taylor,FR,P119,Electronics,3,53.31,UPI,Completed
+T666,2026-09-12,C61,Zachary Hernandez,AU,P153,Clothing,3,484.73,UPI,Returned
+T1,2026-03-02,C146,Jeffrey Reynolds,AU,P166,Electronics,2,399.12,Debit Card,Completed
+T668,2026-09-25,C91,Mr. Anthony Lucas Jr.,AU,P89,Home,5,251.16,Credit Card,Cancelled
+T669,2026-04-13,C80,James Weaver,FR,P75,Home,4,370.5,Debit Card,Returned
+T670,2026-10-09,C41,Scott Baker,IN,P58,Books,2,-29.520411491555144,PayPal,Completed
+T671,2026-01-30,C251,Victor Miller,FR,P188,Books,5,497.84,UPI,Returned
+T672,2026-11-08,C118,Lindsey Williams,UK,P28,Electronics,4,391.95,Debit Card,Cancelled
+T673,2026-07-22,C103,Kenneth Ritter,FR,P191,Home,2,247.47,Credit Card,Cancelled
+T674,2026-07-23,C255,Alexandria Sanchez,FR,P149,Home,3,433.14,PayPal,Cancelled
+T675,2026-08-31,C264,David Greene,FR,P126,Clothing,3,413.3,UPI,Returned
+T676,2026-03-04,C4,Aaron Mitchell,CA,P186,Books,1,381.06,Credit Card,Cancelled
+T677,2026-02-27,C213,Ronald Donovan,UK,P35,Sports,5,186.44,UPI,Cancelled
+T678,2026-04-26,C88,Diane Hunt,DE,P6,Sports,5,269.48,Credit Card,Returned
+T679,2026-08-24,C190,John Hayes,US,P149,Home,5,281.22,Debit Card,Returned
+T680,2026-07-19,C10,Robert Jackson,DE,P45,Sports,5,392.46,PayPal,Completed
+T681,2026-06-29,C147,Krista Ball,DE,P81,Home,4,353.16,Debit Card,Returned
+T682,2026-08-05,C4,Allen Williams,IN,P57,Sports,1,59.64,Credit Card,Returned
+T683,2026-06-08,C108,Heidi Johnson,DE,P131,Sports,3,104.48,UPI,Completed
+T684,2026-02-16,C218,Chelsey Henry,DE,P176,Home,2,219.39,Credit Card,Completed
+T685,2026-04-24,C131,David Rivera,UK,P132,Electronics,3,103.23,Debit Card,Completed
+T686,2025-11-28,C163,Courtney Melendez,AU,P33,Books,5,110.29,UPI,Cancelled
+T1,2026-10-23,C73,Zachary Brown,IN,P45,Home,4,282.87,Debit Card,Returned
+T688,2026-08-18,C218,Allison Jones,UK,P92,Books,2,48.97,Debit Card,Completed
+T689,2026-12-28 16:27:51.748765,C194,Cynthia Williams,CA,P186,Clothing,2,-69.60331360364336,Credit Card,Cancelled
+T690,2026-03-21,C88,Shannon Haney,UK,P179,Home,2,94.64,Credit Card,Returned
+T691,2026-10-20,C11,William Turner,CA,P66,Electronics,3,372.3,Debit Card,Returned
+T692,2026-02-19,C174,Roger Bailey,CA,P78,Home,3,285.78,Credit Card,Cancelled
+T693,2026-02-27,C258,Karla Green,IN,P199,Electronics,3,51.71,UPI,Returned
+T694,2026-04-16,C228,Vincent Hahn,UK,P185,Electronics,1,406.34,Debit Card,Cancelled
+T695,2026-01-20,C4,Heather Buchanan,UK,P122,Books,2,461.96,PayPal,Cancelled
+T696,2026-11-20,C226,Marcus Moore MD,DE,P134,Home,4,417.88,Debit Card,Cancelled
+T697,2026-02-24,C257,Sarah Tate,FR,P73,Electronics,5,396.58,UPI,Returned
+T698,2026-10-30,C262,Ryan Miles,CA,P189,Clothing,1,84.35,Credit Card,Cancelled
+T699,2026-02-11,C27,Brandon Leach,CA,P43,Clothing,4,115.2,Credit Card,Returned
+T700,2026-01-11,C212,Kenneth Robinson,CA,P4,Home,4,38.02,Debit Card,Completed
+T701,2025-12-11,C122,Lisa Ramirez,UK,P106,Clothing,1,230.16,Credit Card,Returned
+T702,2026-07-03,C119,Aaron Skinner,AU,P197,Clothing,5,305.43,PayPal,Completed
+T703,2026-02-03,C5,Morgan Robinson,UK,P154,Clothing,5,61.2,Debit Card,Completed
+T704,2026-01-02,C265,Vincent Allen,FR,P166,Electronics,3,489.83,Credit Card,Cancelled
+T705,2025-11-28,C165,Anthony Rogers,UK,P185,Clothing,2,-73.80042524283172,UPI,Cancelled
+T706,2026-04-14,C133,Dana Horton,UK,P136,Sports,5,82.66,Debit Card,Returned
+T707,2025-12-02,C250,Susan Foster,IN,P111,Electronics,5,167.55,PayPal,Cancelled
+T708,2026-05-24,C87,Brenda Wilson,AU,P23,Electronics,2,469.74,UPI,Returned
+T709,2026-03-15,C291,Peggy Little,UK,P41,Electronics,5,435.35,Debit Card,Completed
+T710,2025-12-17,C142,Dennis Miller,DE,P45,Electronics,3,162.57,PayPal,Completed
+T711,2026-07-14,C39,Kelsey Brown,US,P171,Clothing,2,224.63,Credit Card,Returned
+T712,2026-01-03,C95,Brandy Petersen,US,P160,Electronics,1,120.2,Credit Card,Completed
+T713,2026-10-28,C235,Joseph Lee,UK,P136,Electronics,2,478.05,PayPal,Returned
+T714,2026-03-24,C75,Richard Fox,US,P65,Sports,3,122.96,Debit Card,Completed
+T715,2026-08-26,C193,Olivia Love,DE,P160,Home,3,29.57,UPI,Completed
+T716,2026-08-04,C255,Arthur Mendoza,CA,P101,Clothing,2,79.96,Debit Card,Returned
+T1,2025-12-02,C87,Amanda Rubio,DE,P106,Sports,2,478.36,Debit Card,Returned
+T718,2026-02-20,C291,Amanda Mcfarland,CA,P134,Clothing,2,43.39,Debit Card,Completed
+T719,2025-12-28,C165,Alyssa Curtis,US,P54,Electronics,2,159.97,UPI,Cancelled
+T720,2026-02-18,C28,Dawn Myers,CA,P50,Electronics,3,252.47,Credit Card,Completed
+T721,2026-09-30,C4,Jeremiah Wallace,IN,P139,Electronics,3,163.73,UPI,Completed
+T722,2026-04-11,C300,Mark Cook,IN,P170,Home,1,146.46,UPI,Returned
+T723,2026-07-31,,Stephanie Rangel,AU,P11,Electronics,2,252.53,Credit Card,Completed
+T724,2026-03-27,C101,Philip Hart II,US,P162,Electronics,1,75.65,PayPal,Completed
+T725,2026-07-31,C93,Ronald Jones,DE,P61,Sports,2,165.89,PayPal,Returned
+T726,2026-02-14,C269,Austin Salinas,DE,P125,Books,2,10.37,UPI,Returned
+T727,2026-08-13,C169,Patrick Christensen,AU,P86,Electronics,2,439.75,PayPal,Cancelled
+T728,2026-04-29,C171,Joshua Clark,UK,P183,Books,2,68.32,Credit Card,Completed
+T1,2026-07-06,C55,Dr. Holly Jones,CA,P40,Clothing,5,377.73,Debit Card,Cancelled
+T730,2025-12-05,C116,David Atkins,DE,P189,Sports,3,480.76,Credit Card,Completed
+T731,2026-02-17,C284,Joe Lucero,DE,P25,Home,1,249.43,PayPal,Cancelled
+T732,2025-12-10,C258,Jason Brown,CA,P42,Electronics,3,365.09,PayPal,Completed
+T733,2026-05-09,C177,Kevin Martin,UK,P113,Books,3,354.77,Credit Card,Returned
+T734,2026-01-10,C222,Gregory Walker,CA,P119,Sports,2,311.25,UPI,Cancelled
+T735,2026-03-10,C245,Patricia Sanders,CA,P144,Clothing,5,165.61,UPI,Completed
+T736,2026-04-08,C7,Kimberly Powell,AU,P87,Books,2,350.85,PayPal,Returned
+T737,2026-08-07,C130,Margaret Lynch MD,UK,P132,Sports,2,331.3,PayPal,Returned
+T738,2026-01-19,C92,Ann Munoz,IN,P75,Sports,1,88.83,UPI,Cancelled
+T739,2026-09-21,C30,Michael Simmons,AU,P29,Electronics,5,347.29,UPI,Returned
+T740,2026-03-10,C135,Heather Hill,CA,P102,Home,4,259.23,PayPal,Cancelled
+T741,2026-04-23,C110,Caitlin Faulkner,FR,P53,Books,5,299.18,PayPal,Cancelled
+T742,2026-10-15,C149,Donna Foley,UK,P40,Sports,4,303.51,Debit Card,Returned
+T743,2026-09-05,C28,Katherine Mullins,UK,P194,Books,5,406.05,Credit Card,Completed
+T744,2026-10-08,C130,Jacob Hawkins,DE,P14,Clothing,1,422.67,UPI,Cancelled
+T745,2026-08-12,C113,Susan Casey,DE,P115,Sports,1,115.98,Credit Card,Cancelled
+T746,2026-07-26,C219,Lindsey Patton,AU,P116,Electronics,3,257.46,PayPal,Completed
+T747,2026-07-31,C40,Darius Adams,US,P24,Home,2,177.29,Debit Card,Completed
+T748,2026-11-09,C37,Caleb Jones,CA,P20,Clothing,1,280.19,Credit Card,Completed
+T749,2026-07-01,C282,Jason Zuniga,IN,P106,Clothing,4,214.51,UPI,Cancelled
+T750,2026-08-29,C247,Anthony Mcdonald,DE,P162,Clothing,3,109.26,Debit Card,Returned
+T751,2026-02-16,C248,David Williams,US,P195,Electronics,5,23.55,Credit Card,Cancelled
+T1,2026-09-24,C3,Alexis Smith,FR,P20,Home,1,131.59,PayPal,Cancelled
+T753,2026-11-27,C169,Jeffrey Douglas,FR,P69,Electronics,1,248.17,UPI,Returned
+T754,2025-12-01,C235,Sarah Goodwin,UK,P40,Home,1,89.92,Credit Card,Returned
+T755,2025-12-19,C164,Patrick Ortiz,FR,P59,Books,5,214.59,PayPal,Cancelled
+T756,2026-07-17,C149,Gregory Warren,DE,P183,Electronics,1,95.71,UPI,Completed
+T757,2026-09-14,C290,Karen Sanders,UK,P150,Clothing,2,333.44,Credit Card,Cancelled
+T758,2026-09-27,C148,Jorge Murray,IN,P162,Sports,3,375.9,UPI,Returned
+T759,2026-05-30,C39,Laura Edwards,IN,P31,Clothing,5,438.06,Credit Card,Returned
+T760,2026-07-22,C189,Amanda Carter,US,P110,Clothing,4,129.08,Debit Card,Cancelled
+T761,2026-01-06,C85,Tammy Williams,DE,P15,Electronics,5,90.62,Credit Card,Returned
+T762,2026-11-24,C289,Eric Palmer,IN,P58,Home,2,346.54,Credit Card,Cancelled
+T763,2026-11-20,C226,Robert Buckley,AU,P111,Clothing,1,107.32,UPI,Completed
+T764,2026-05-27,C94,Monica Benitez,AU,P153,Clothing,3,148.22,Credit Card,Completed
+T765,2026-03-18,C99,William Brooks,AU,P125,Books,3,138.14,Debit Card,Returned
+T766,2026-05-19,C100,Teresa Watkins,UK,P70,Books,5,257.05,UPI,Completed
+T767,2026-07-15,C286,Rebecca Alvarado,UK,P184,Clothing,3,248.75,UPI,Completed
+T768,2026-08-15,C190,Dennis Martin,IN,P182,Home,1,308.09,Debit Card,Cancelled
+T769,2026-09-03,C62,Eric Jones,DE,P98,Books,5,222.82,Debit Card,Cancelled
+T770,2026-02-26,C16,Susan Owens,FR,P88,Clothing,4,-19.567870079662068,Credit Card,Completed
+T771,2026-02-19,C22,Emily Brown,CA,P200,Books,5,215.54,Credit Card,Completed
+T772,2026-02-10,C8,Lucas Brennan,CA,P121,Home,1,334.94,UPI,Cancelled
+T773,2026-01-24,C198,Laurie Harris,IN,P98,Electronics,4,97.65,PayPal,Completed
+T774,2026-05-05,C57,Frances Johnson,IN,P8,Clothing,5,139.19,PayPal,Completed
+T775,2026-08-12,C96,Thomas Woods,AU,P80,Books,1,317.34,PayPal,Returned
+T776,2026-01-15,C89,James Watson,DE,P138,Electronics,1,433.27,PayPal,Completed
+T777,2026-11-26,C261,Christine Martinez,AU,P29,Clothing,2,159.42,UPI,Cancelled
+T778,2026-04-28,C16,Samuel Lindsey,FR,P144,Books,2,210.14,PayPal,Completed
+T779,2026-02-28,C43,Susan Martin,US,P21,Sports,4,98.82,Credit Card,Cancelled
+T780,2026-08-04,C179,Stephen Glass,IN,P121,Clothing,2,263.75,UPI,Completed
+T781,2026-01-15,C214,Heather Peterson,FR,P161,Sports,3,307.78,PayPal,Completed
+T782,2026-06-14,C21,Tammy Perez,AU,P148,Electronics,5,77.0,UPI,Completed
+T783,2026-06-17,C112,Brittany Tran,CA,P11,Clothing,4,255.4,UPI,Returned
+T784,2026-02-18,C171,Terry Santana,CA,P191,Clothing,1,200.14,Credit Card,Returned
+T785,2026-09-23,C184,Jason Martinez,AU,P129,Sports,4,65.35,Debit Card,Completed
+T786,2026-10-15,C198,Paul Garcia,US,P139,Electronics,3,38.42,UPI,Cancelled
+T787,2026-05-27,C158,Kenneth Sherman,CA,P166,Clothing,4,220.33,PayPal,Returned
+T788,2026-09-02,C218,Levi Johnson,DE,P18,Home,1,132.68,UPI,Completed
+T789,2026-06-18,C248,Nicolas Anderson,US,P152,Books,2,406.67,UPI,Returned
+T790,2026-04-30,C113,Teresa May,AU,P50,Home,2,401.44,Debit Card,Cancelled
+T791,2026-06-12,C282,Rose Nixon,AU,P156,Sports,1,469.34,UPI,Returned
+T792,2026-08-05,C30,Mary Briggs,FR,P63,Books,1,305.78,Credit Card,Cancelled
+T793,2026-08-04,C5,Vanessa Lynn,US,P161,Sports,3,447.91,UPI,Cancelled
+T794,2026-05-09,C19,Diane Barnett,AU,P70,Home,2,284.65,Credit Card,Cancelled
+T795,2026-08-15,C183,Karen Wells,FR,P191,Home,3,240.21,PayPal,Cancelled
+T796,2026-03-10,C28,Nichole Vang,FR,P179,Sports,1,236.02,PayPal,Returned
+T1,2025-12-21,C41,Kimberly Prince,AU,P124,Books,4,436.65,Credit Card,Completed
+T798,2026-06-17,C130,Susan Phillips,CA,P10,Sports,2,338.91,UPI,Returned
+T799,2026-04-15,C266,Traci Graham,DE,P125,Home,1,39.7,Debit Card,Returned
+T800,2026-05-30,C76,Lisa Smith,DE,P138,Electronics,3,390.08,Credit Card,Cancelled
+T801,2026-08-23,C31,George Davis,FR,P180,Books,4,472.52,UPI,Returned
+T802,2026-02-13,C178,Amanda Ray,FR,P22,Clothing,5,171.79,PayPal,Completed
+T803,2026-09-24,C210,Jennifer Ferguson,FR,P148,Sports,1,438.7,Debit Card,Cancelled
+T804,2026-01-16,C257,Marie Meyer,IN,P200,Clothing,3,52.22,Credit Card,Completed
+T805,2025-12-26,C290,Brooke Garcia,AU,P93,Home,2,175.81,Credit Card,Completed
+T806,2026-11-16,C72,Matthew Davis,CA,P5,Clothing,2,381.04,UPI,Returned
+T807,2026-01-17,C5,Jacob Adams,FR,P79,Home,4,128.69,UPI,Returned
+T808,2026-04-30,C94,Joy Hardin,UK,P106,Sports,4,157.79,Credit Card,Completed
+T809,2026-07-12,C61,Megan Olsen,US,P118,Books,5,288.34,Debit Card,Completed
+T810,2026-06-17,C66,Janice Curry,DE,P39,Sports,3,147.86,UPI,Completed
+T811,2026-10-10,C295,Grace Stewart,AU,P36,Books,4,266.6,Debit Card,Returned
+T812,2026-05-24,C151,Cynthia Johnson,UK,P136,Home,2,195.6,UPI,Returned
+T813,2026-01-15,C7,Andrew Gates,AU,P94,Books,3,394.46,UPI,Returned
+T814,2026-10-30,C52,Donald Whitney,FR,P165,Home,3,423.71,UPI,Returned
+T815,2026-01-07,C278,James Mcdonald,XYZ,P16,Home,4,216.32,Debit Card,Completed
+T816,2026-03-20,C156,Alicia Guzman,IN,P36,Sports,3,356.27,Debit Card,Completed
+T817,2025-12-22,C292,Rachel Lee,FR,P4,Sports,4,403.69,Credit Card,Cancelled
+T818,2026-04-09,C90,Deborah Meyer,AU,P42,Electronics,1,53.84,Credit Card,Completed
+T819,2026-08-18,C259,Deborah Alexander,AU,P159,Books,5,142.57,Debit Card,Returned
+T820,2026-08-24,C31,Erica Bond,UK,P45,Electronics,3,226.75,PayPal,Completed
+T821,2026-01-18,C31,Lori Romero,XYZ,P28,Clothing,2,190.84,Debit Card,Cancelled
+T1,2026-10-07,C67,Michael Gonzalez,CA,P155,Books,3,446.8,UPI,Returned
+T823,2026-02-28,C193,Daniel Ramirez,FR,P123,Books,2,89.3,PayPal,Completed
+T824,2026-08-05,C256,Leonard Francis,IN,P129,Books,5,355.37,PayPal,Completed
+T825,2026-06-03,C149,Kara Wilson,UK,P101,Sports,3,199.53,PayPal,Cancelled
+T826,2026-09-01,C178,Jason Flores,US,P106,Sports,5,316.83,UPI,Completed
+T827,2026-11-14,C59,Jaclyn Jones,US,P158,Sports,2,461.17,UPI,Completed
+T828,2026-07-07,C106,Rodney Olsen,DE,P130,Home,4,403.43,PayPal,Completed
+T829,2026-05-01,C34,Tracy Frey,CA,P183,Sports,1,431.35,Debit Card,Cancelled
+T830,2026-10-09,C97,Jeffrey Adams,FR,P150,Sports,5,153.5,PayPal,Cancelled
+T831,2026-07-16,C42,Dean Martinez,AU,P50,Electronics,4,237.05,Credit Card,Completed
+T832,2026-03-16,C76,Deanna Campos,IN,P155,Books,4,377.27,Credit Card,Returned
+T833,2026-11-16,C219,Olivia Sutton,AU,P51,Books,5,266.37,PayPal,Cancelled
+T834,2026-11-19,C10,Lee Ford,IN,P174,Books,1,430.19,Debit Card,Returned
+T835,2025-12-03,C175,Larry Day,FR,P122,Clothing,2,350.34,Debit Card,Returned
+T836,2026-10-16,C155,Aaron Bailey,DE,P136,Home,-5,389.06,Credit Card,Returned
+T837,2026-02-14,C51,Sarah Hubbard,CA,P150,Clothing,2,250.32,PayPal,Completed
+T838,2026-05-18,C195,Tammy White,IN,P155,Electronics,1,99.16,Credit Card,Returned
+T839,2026-05-10,C169,Nina Short,DE,P53,Sports,4,406.33,Debit Card,Returned
+T840,2026-06-11,C48,Johnathan Hanson,FR,P67,Electronics,1,309.28,PayPal,Completed
+T841,2026-05-15,C25,Angela Pittman,UK,P162,Electronics,2,344.12,Debit Card,Completed
+T842,2025-12-05,C16,Christopher Cochran,CA,P168,Home,1,193.04,Debit Card,Completed
+T843,2026-08-21,C121,Suzanne Peterson,FR,P120,Sports,1,10.83,PayPal,Cancelled
+T844,2026-08-28,C161,Madeline Delgado,US,P142,Home,3,230.37,PayPal,Cancelled
+T845,2026-06-09,C206,Steven Brown,IN,P153,Electronics,2,245.76,UPI,Returned
+T846,2026-11-02,C123,Mark Ward,CA,P116,Books,1,185.95,Debit Card,Returned
+T847,2026-03-19,C12,Shelly Thomas,US,P92,Sports,4,12.01,Credit Card,Cancelled
+T848,2026-11-26,C296,Scott Meadows,DE,P19,Clothing,4,298.72,PayPal,Cancelled
+T849,2026-01-17,C221,Victor Myers,UK,P192,Sports,2,245.2,UPI,Completed
+T850,2026-02-21,C19,Ann Blackburn,AU,P174,Books,3,317.63,Credit Card,Cancelled
+T851,2026-06-19,C246,Gina Hernandez,FR,P197,Books,3,74.22,UPI,Completed
+T852,2026-05-19,C230,Chris Ward,AU,P8,Clothing,-2,97.74,Credit Card,Cancelled
+T1,2026-09-03,C231,Michael Jones,US,P194,Books,2,80.35,PayPal,Returned
+T854,2026-04-06,C236,Shane Barnes,UK,P54,Sports,4,393.03,Credit Card,Completed
+T855,2025-12-10,C122,Patrick Clay,FR,P192,Books,4,246.69,Debit Card,Completed
+T856,2026-04-13,C103,Allison Crawford,UK,P142,Sports,5,434.89,UPI,Completed
+T857,2026-03-07,C66,Steven Garza,FR,P182,Clothing,4,341.02,UPI,Returned
+T858,2026-03-12,C239,Monica Berg,US,P69,Home,5,332.49,PayPal,Returned
+T859,2026-02-21,C121,Martin Cordova,DE,P39,Home,2,430.01,Debit Card,Cancelled
+T860,2026-04-12,C121,Yvette Guerrero,IN,P17,Clothing,3,425.32,Debit Card,Cancelled
+T861,2026-06-25,C87,Natalie Golden,IN,P197,Sports,5,129.16,UPI,Returned
+T862,2026-08-09,C78,Paige Barron,CA,P128,Electronics,2,211.26,PayPal,Returned
+T863,2026-02-14,C80,Robert Gross,AU,P3,Sports,4,355.49,UPI,Cancelled
+T864,2026-11-23,C287,Brian Adams,FR,P82,Clothing,1,263.94,Debit Card,Cancelled
+T865,2026-01-01,C139,Sherry Brown,FR,P180,Books,3,50.74,Credit Card,Returned
+T866,2026-07-23,C69,Paul Lamb,UK,P150,Electronics,5,323.44,Debit Card,Completed
+T867,2026-01-22,C176,Jenna Carter,AU,P148,Sports,3,223.29,PayPal,Completed
+T868,2026-06-06,C181,David Lewis,DE,P135,Books,1,322.82,PayPal,Cancelled
+T869,2025-12-03,C247,Laura Joyce,UK,P75,Books,3,333.43,Debit Card,Returned
+T870,2026-04-21,C265,Ryan Campbell,DE,P32,Home,5,73.48,Credit Card,Completed
+T871,2026-06-14,C223,Miss Tina Schultz,FR,P163,Clothing,3,159.79,Debit Card,Completed
+T872,2025-12-16,C297,Sheri Soto,AU,P84,Electronics,3,91.08,Credit Card,Completed
+T873,2026-06-17,C208,Jennifer Hawkins,UK,P76,Books,5,304.21,UPI,Returned
+T874,2026-06-15,C109,Donald Gonzalez,FR,P9,Electronics,4,113.17,PayPal,Cancelled
+T875,2026-04-12,C165,Alexander Norton,DE,P29,Electronics,5,455.17,UPI,Returned
+T876,2026-02-15,C141,Jennifer Villegas,UK,P179,Clothing,3,127.95,Credit Card,Returned
+T877,2026-09-04,C223,Shannon Moon,UK,P38,Home,4,165.06,Credit Card,Returned
+T878,2026-03-29,C157,Susan Griffith,AU,P81,Sports,3,142.55,Credit Card,Cancelled
+T879,2026-10-12,C207,Monica Dixon,FR,P188,Clothing,5,89.42,PayPal,Completed
+T880,2025-12-18,C89,Thomas Davis,DE,P10,Home,3,295.06,PayPal,Completed
+T881,2026-09-11,C281,Michele Spencer,IN,P166,Sports,1,124.15,Credit Card,Cancelled
+T1,2026-01-20,C239,Deborah Nguyen,DE,P2,Home,3,239.56,PayPal,Cancelled
+T883,2026-01-13,C227,Rodney Best,CA,P23,Books,5,456.79,Debit Card,Returned
+T884,2025-12-29,C161,Miss Lindsey Miller,CA,P58,Books,5,100.19,UPI,Completed
+T885,2026-08-04,C130,Billy Schultz,UK,P55,Clothing,1,118.32,Debit Card,Completed
+T886,2026-08-04,C161,Ryan Campbell,US,P173,Clothing,5,431.88,Debit Card,Returned
+T887,2026-04-08,C86,Molly Fernandez,US,P36,Books,1,36.27,Debit Card,Cancelled
+T888,2026-07-04,C57,Dr. Joseph Johnson DDS,DE,P177,Electronics,3,303.94,UPI,Completed
+T889,2026-02-12,C36,Amanda Greene,AU,P160,Electronics,5,179.98,UPI,Completed
+T890,2026-08-28,C249,Dakota Terry,DE,P133,Clothing,5,380.71,Debit Card,Cancelled
+T891,2026-07-03,C256,Andrea Smith,AU,P49,Books,5,126.38,Debit Card,Returned
+T892,2026-01-15,C69,Misty Moore,DE,P91,Home,2,52.65,UPI,Cancelled
+T893,2025-12-07,C120,Leah Joseph,DE,P122,Books,5,381.1,Credit Card,Cancelled
+T894,2026-02-10,C141,Brian Vaughn,FR,P60,Books,4,383.57,UPI,Completed
+T895,2026-03-19,C48,Joseph Brown,AU,P185,Electronics,4,51.77,PayPal,Cancelled
+T896,2025-12-08,C243,Alexandria Hughes,US,P193,Sports,3,289.6,PayPal,Returned
+T897,2026-07-31,C141,Christopher Watson,UK,P5,Clothing,5,487.62,PayPal,Completed
+T898,2025-12-06,C281,Joseph Hill,UK,P27,Home,1,206.83,PayPal,Completed
+T899,2026-04-03,C102,Charles Perez,DE,P91,Electronics,5,113.85,Debit Card,Cancelled
+T900,2026-10-17,C178,Javier Bailey,DE,P21,Electronics,5,41.07,Credit Card,Returned
+T901,2025-12-30,C1,Tracy Young,IN,P18,Sports,2,84.59,UPI,Returned
+T902,2025-12-25,C129,Matthew Lewis,US,P75,Sports,5,367.26,Credit Card,Returned
+T903,2026-07-25,C281,James Morris,AU,P158,Books,4,122.8,PayPal,Completed
+T904,2026-10-24,C76,Sharon Jackson,IN,P35,Sports,2,274.07,Debit Card,Completed
+T905,2026-04-02,C63,Valerie Sweeney,IN,P92,Electronics,4,86.64,PayPal,Cancelled
+T906,2026-10-28,C135,Anne Johnson,XYZ,P54,Books,2,335.87,UPI,Completed
+T907,2026-03-23,C214,Dominique Mccarthy,FR,P154,Clothing,5,233.12,PayPal,Returned
+T908,2026-06-24,C99,Aaron Kim,FR,P160,Books,5,399.52,Debit Card,Cancelled
+T909,2026-06-14,C235,Robin Mendoza,UK,P112,Electronics,3,142.37,UPI,Returned
+T910,2025-11-28,C26,Rick Gamble,DE,P20,Clothing,5,182.43,PayPal,Cancelled
+T911,2026-01-25,C75,Gabriela White,AU,P124,Books,1,182.41,Debit Card,Returned
+T912,2026-10-26,C85,Daniel Chavez,US,P163,Electronics,5,245.56,Debit Card,Completed
+T913,2026-02-03,C284,Lindsey Wilson,IN,P43,Home,4,115.34,Credit Card,Returned
+T914,2026-10-31,C196,Angela Roberson,AU,P40,Electronics,5,374.63,UPI,Returned
+T1,2026-12-28 16:27:51.748501,C33,Megan Hughes,IN,P190,Books,4,484.41,Credit Card,Completed
+T916,2026-10-16,C230,Amanda White,CA,P8,Electronics,1,297.89,UPI,Returned
+T917,2026-02-09,C192,William Thomas,IN,P145,Books,5,411.22,PayPal,Cancelled
+T918,2026-09-03,C5,Andrew Boyer,UK,P66,Electronics,2,124.28,Debit Card,Cancelled
+T919,2026-08-24,C196,George Cardenas,FR,P3,Books,5,391.09,Credit Card,Returned
+T920,2026-01-17,C150,James David,CA,P45,Clothing,4,61.89,UPI,Cancelled
+T921,2026-08-14,C279,Jennifer Green MD,AU,P198,Books,1,29.09,PayPal,Returned
+T922,2026-02-20,C213,Clarence Roberts,CA,P79,Electronics,2,289.22,UPI,Returned
+T923,2026-02-20,C185,Tracy Harrison,US,P26,Books,3,398.72,UPI,Returned
+T924,2026-04-07,C235,Sean Nelson,IN,P99,Electronics,3,252.24,PayPal,Returned
+T925,2026-05-01,C8,Emily Wright,IN,P182,Home,2,104.14,PayPal,Completed
+T926,2025-12-18,C200,Nicholas Hunter,IN,P170,Books,2,379.54,UPI,Cancelled
+T927,2026-11-06,C61,Natalie Walker,UK,P99,Clothing,1,414.62,UPI,Cancelled
+T928,2026-08-12,C32,Benjamin Garrett,US,P148,Books,5,64.67,Debit Card,Cancelled
+T929,2026-10-20,C26,Jessica Thompson,CA,P16,Sports,3,332.75,Credit Card,Cancelled
+T930,2026-01-18,C1,Thomas Taylor,DE,P35,Sports,4,356.1,UPI,Cancelled
+T931,2026-10-11,C150,Haley Donaldson,US,P142,Sports,5,113.21,PayPal,Returned
+T932,2025-12-30,C43,Jeremy Gray,IN,P73,Books,4,143.26,UPI,Completed
+T933,2026-05-25,C172,Mark Pham,FR,P101,Clothing,2,451.03,UPI,Completed
+T934,2026-10-29,C114,Jeffrey Ray,UK,P135,Clothing,1,283.45,PayPal,Returned
+T935,2026-11-24,C131,Elaine Weber,XYZ,P144,Sports,1,107.66,Credit Card,Cancelled
+T936,2026-05-27,C114,Felicia Anderson,US,P158,Books,5,469.87,UPI,Returned
+T937,2026-05-06,C31,Ricardo Berry,FR,P89,Books,1,301.19,PayPal,Completed
+T938,2026-08-09,C257,Jill Rodriguez,UK,P84,Books,2,438.45,Debit Card,Cancelled
+T939,2026-09-08,C131,Michael Cherry,FR,P187,Home,3,88.54,Credit Card,Completed
+T940,2026-03-17,C22,Crystal Warner,FR,P34,Electronics,3,177.62,Debit Card,Returned
+T941,2025-11-27,C32,Brian Arroyo,AU,P185,Home,1,497.11,PayPal,Completed
+T942,2026-08-12,C180,Dawn Bonilla,UK,P102,Sports,2,402.75,Credit Card,Completed
+T943,2026-03-07,C253,Carol Wagner,FR,P163,Clothing,4,64.92,Credit Card,Returned
+T944,2026-04-25,C67,Patrick Griffin,FR,P80,Sports,5,366.93,Credit Card,Cancelled
+T945,2026-06-02,C191,Lisa Brewer,AU,P163,Sports,4,134.23,Credit Card,Completed
+T946,2026-02-04,C213,Steven Scott,AU,P188,Home,3,437.31,UPI,Completed
+T947,2025-12-03,C228,Mark Harrison,FR,P161,Books,5,430.69,Debit Card,Returned
+T948,2026-06-16,C261,Jonathan Green,US,P56,Electronics,3,88.33,UPI,Cancelled
+T949,2026-08-20,C14,Vanessa Crane,CA,P51,Home,1,-69.88194187248679,PayPal,Cancelled
+T950,2026-07-27,C216,Courtney Miller,IN,P120,Electronics,1,139.08,Credit Card,Returned
+T951,2026-05-08,C160,Elizabeth Huber,CA,P36,Sports,1,15.27,UPI,Completed
+T952,2026-10-02,C225,Zachary Ball,US,P190,Home,1,114.87,PayPal,Returned
+T953,2026-04-28,C47,Donna Padilla,AU,P165,Sports,1,48.96,PayPal,Completed
+T954,2026-02-09,C294,Barbara Mitchell,UK,P72,Clothing,1,331.34,UPI,Returned
+T955,2026-05-19,C187,Kimberly Martinez,AU,P92,Books,2,53.24,Debit Card,Completed
+T956,2026-04-17,C123,Marie Weeks,UK,P82,Sports,2,480.76,Debit Card,Cancelled
+T957,2026-11-22,C132,Robert Nelson,IN,P52,Electronics,4,436.88,UPI,Returned
+T958,2026-10-30,C43,Ashley Smith,US,P45,Home,3,322.34,Debit Card,Returned
+T1,2026-10-24,C227,David Yoder,AU,P172,Books,5,397.9,UPI,Cancelled
+T1,2026-07-28,C67,Aaron Willis,CA,P148,Books,4,448.68,Credit Card,Completed
+T961,2026-04-21,C182,Damon Haney,DE,P134,Clothing,4,437.75,PayPal,Returned
+T962,2026-05-26,C88,Tina Schaefer,IN,P32,Sports,3,330.74,UPI,Cancelled
+T963,2026-02-18,C140,Michael Holden,CA,P83,Home,5,245.86,UPI,Cancelled
+T964,2026-02-10,C276,Susan Montgomery MD,FR,P111,Books,-4,436.37,Debit Card,Returned
+T965,2026-04-26,C196,Janice Burke,IN,P8,Electronics,1,243.91,UPI,Cancelled
+T966,2026-01-06,C290,Sarah Kennedy,US,P47,Electronics,4,212.86,UPI,Cancelled
+T967,2026-09-17,C282,Jessica Baird,DE,P150,Electronics,4,170.32,Debit Card,Returned
+T968,2026-07-18,C28,Julie Armstrong,IN,P187,Home,2,471.45,Debit Card,Completed
+T969,2026-08-28,C287,Charles Johnson,IN,P22,Home,2,118.91,PayPal,Returned
+T970,2026-08-16,C192,Gary Mejia,UK,P156,Sports,5,430.36,UPI,Completed
+T971,2026-07-29,C183,Justin Bond,IN,P45,Books,2,24.12,PayPal,Returned
+T972,2026-10-16,C176,Mrs. Sarah Bennett,FR,P130,Electronics,3,235.08,PayPal,Completed
+T973,2026-08-19,C165,Richard Morgan,AU,P114,Electronics,-1,114.01,Credit Card,Returned
+T974,2026-01-31,C238,Jonathan Walsh,IN,P170,Sports,5,480.52,PayPal,Cancelled
+T975,2026-06-16,C82,Victor Hudson,UK,P60,Sports,2,334.02,UPI,Cancelled
+T976,2026-06-09,C29,Samuel Shields,IN,P78,Sports,4,432.05,UPI,Cancelled
+T977,2026-09-16,C200,James Gomez,UK,P43,Electronics,5,341.64,Credit Card,Returned
+T978,2026-08-15,C174,Anthony Ortega,IN,P104,Books,1,65.38,PayPal,Completed
+T979,2026-04-04,C128,Lisa Valdez,AU,P51,Electronics,5,495.34,Debit Card,Completed
+T980,2026-01-08,C295,Samantha Wyatt,IN,P110,Clothing,5,269.11,PayPal,Completed
+T981,2026-05-26,C295,Daniel Medina,UK,P108,Books,3,115.17,UPI,Cancelled
+T982,2026-05-26,C162,Wendy Fuentes,DE,P154,Books,2,490.78,PayPal,Completed
+T983,2026-03-14,C37,Rachel Bass,DE,P167,Home,2,293.18,UPI,Cancelled
+T984,2026-01-20,C197,Carlos Williams,DE,P135,Books,2,139.99,Credit Card,Completed
+T985,2026-11-14,C150,Justin Lee,FR,P59,Sports,4,228.2,UPI,Completed
+T986,2026-06-15,C214,Laurie Sanchez,AU,P172,Electronics,5,185.57,PayPal,Returned
+T987,2026-06-07,C115,Lauren Russell,DE,P119,Books,1,194.92,UPI,Cancelled
+T988,2026-02-18,C70,Jordan Vazquez,DE,P21,Electronics,1,438.9,UPI,Completed
+T989,2026-12-28 16:27:51.748654,C46,Tonya Crane,CA,P135,Sports,5,467.24,UPI,Cancelled
+T990,2025-12-01,C110,Sarah Huang,US,P93,Clothing,4,450.82,Credit Card,Cancelled
+T991,2026-08-29,C128,Nicole Watson PhD,AU,P53,Books,3,380.64,Credit Card,Cancelled
+T992,2026-08-04,C88,Jeanne Meyer,US,P62,Clothing,2,78.18,PayPal,Completed
+T993,2026-04-21,C221,Calvin Simon,US,P73,Clothing,5,31.91,Credit Card,Cancelled
+T994,2026-02-11,C69,Miguel Garrett,US,P187,Sports,3,420.21,Credit Card,Returned
+T995,2026-10-14,C194,Martha Gutierrez,XYZ,P199,Electronics,5,361.53,PayPal,Completed
+T996,2026-01-13,C33,Brad Frey DVM,IN,P125,Sports,3,410.8,Credit Card,Completed
+T997,2026-07-15,C187,Andre Norris,US,P5,Books,5,431.94,PayPal,Returned
+T998,2026-01-25,C147,Samuel Diaz,CA,P173,Electronics,5,339.5,Debit Card,Returned
+T999,2025-12-02,C161,John Owens,UK,P182,Sports,4,277.33,PayPal,Returned
+T1000,2026-06-11,C5,Kristen Schroeder,IN,P151,Clothing,3,126.71,UPI,Cancelled
